@@ -456,7 +456,8 @@
         var host = groups[g].closest('[data-el-cefr-box]');
         var cta = host ? host.querySelector('[data-el-cefr-btn]') : null;
         if (cta && !cta.getAttribute('data-cefr-locked')) {
-          cta.textContent = 'Get my ' + lv + ' CEFR report — $4.99';
+          var tpl = cta.getAttribute('data-cefr-cta-tpl');
+          cta.textContent = tpl ? tpl.replace('{LV}', lv) : ('Get my ' + lv + ' CEFR report — $4.99');
         }
       }
     }
@@ -469,6 +470,50 @@
         if (CEFR_LEVELS.indexOf(lv) < 0) { return; }
         try { window.localStorage.setItem('el_cefr_pick', lv); } catch (e) {}
         applyPick(lv);
+      });
+    }
+    /* Sprint 9 Wave 2: 3-Question Instant CEFR Level Check on home hero */
+    var mc = document.querySelector('[data-el-mini-check]');
+    if (mc) {
+      var ans = {};
+      var badge = mc.querySelector('[data-mc-badge]');
+      var resBox = mc.querySelector('[data-mc-result]');
+      var resTxt = mc.querySelector('[data-mc-result-text]');
+      var notes = {
+        A2: 'Elementary — build core tenses & everyday patterns.',
+        B1: 'Intermediate — fix tense, article & preposition gaps.',
+        B2: 'Upper-intermediate — sharpen conditionals & clauses.',
+        C1: 'Advanced — polish nuance, inversion & formal style.'
+      };
+      mc.addEventListener('click', function (ev) {
+        var rst = ev.target && ev.target.closest ? ev.target.closest('[data-mc-reset]') : null;
+        if (rst) {
+          ans = {};
+          var allBtns = mc.querySelectorAll('[data-mc-q]');
+          for (var r = 0; r < allBtns.length; r++) { allBtns[r].setAttribute('aria-pressed', 'false'); }
+          if (badge) { badge.textContent = '0/3'; badge.classList.remove('is-done'); }
+          if (resBox) { resBox.hidden = true; }
+          return;
+        }
+        var opt = ev.target && ev.target.closest ? ev.target.closest('[data-mc-q]') : null;
+        if (!opt) { return; }
+        var q = opt.getAttribute('data-mc-q');
+        var sibs = mc.querySelectorAll('[data-mc-q="' + q + '"]');
+        for (var s = 0; s < sibs.length; s++) { sibs[s].setAttribute('aria-pressed', sibs[s] === opt ? 'true' : 'false'); }
+        ans[q] = opt.getAttribute('data-mc-ok') === '1' ? 1 : 0;
+        var count = Object.keys(ans).length;
+        if (count < 3) {
+          if (badge) { badge.textContent = count + '/3'; }
+          return;
+        }
+        var score = (ans['1'] || 0) + (ans['2'] || 0) + (ans['3'] || 0);
+        var rec = score === 0 ? 'A2' : (score === 1 ? 'B1' : (score === 2 ? 'B2' : 'C1'));
+        try { window.localStorage.setItem('el_cefr_pick', rec); } catch (e) {}
+        applyPick(rec);
+        if (badge) { badge.textContent = 'Estimated: ' + rec; badge.classList.add('is-done'); }
+        if (resTxt) { resTxt.innerHTML = '<b>Recommended: ' + rec + '</b> (' + score + '/3) — ' + notes[rec]; }
+        if (resBox) { resBox.hidden = false; }
+        if (window.elTrack) { window.elTrack('mini_level_check_complete', { level: rec, score: score }); }
       });
     }
   }
