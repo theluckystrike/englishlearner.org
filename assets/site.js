@@ -402,10 +402,76 @@
     }
   }
 
-  /* Workbook funnel for GA4 ecommerce: view_item on the sales page (sent in loadAnalytics), begin_checkout on a buy click.
+  /* Workbook & CEFR Report funnel for GA4 ecommerce: view_item on the sales page (sent in loadAnalytics), begin_checkout on a buy click.
      The shop sends the purchase server-side. When GA4 is loaded (consent given or not needed), the buy
      link carries the GA client and session ids so that purchase joins this visitor's session. */
   var FYE_ITEM = { item_id: 'fye-v1', item_name: 'Fix Your English workbook', price: 6.99, quantity: 1 };
+  var CEFR_ITEM = { item_id: 'el_cefr_report', item_name: 'CEFR Level Report + 4-Week English Study Plan', price: 4.99, quantity: 1 };
+  var CN_ZONES = ['Asia/Shanghai', 'Asia/Urumqi', 'Asia/Chongqing', 'Asia/Chungking', 'Asia/Harbin', 'Asia/Kashgar', 'PRC'];
+  var CEFR_LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
+
+  function isChinese() {
+    var tz = timeZone();
+    if (CN_ZONES.indexOf(tz) >= 0) { return true; }
+    try {
+      var langs = (navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || '']);
+      return /^zh(\b|-|_|$)/i.test(String(langs[0] || ''));
+    } catch (e) { return false; }
+  }
+  window.elIsChinese = isChinese;
+
+  function wireGlobalOffers() {
+    var zh = isChinese();
+    if (zh) {
+      var zhOnly = document.querySelectorAll('[data-el-zh-only]');
+      for (var i = 0; i < zhOnly.length; i++) { zhOnly[i].hidden = false; }
+      var strips = document.querySelectorAll('[data-el-global-strip][data-el-zh-swap="1"]');
+      for (var j = 0; j < strips.length; j++) {
+        var box = strips[j];
+        var slug = box.getAttribute('data-el-global-strip') || 'page';
+        var src = 'top-' + slug;
+        box.setAttribute('data-s2-product', 'fye-v1');
+        box.setAttribute('data-s2-price', '6.99');
+        box.setAttribute('data-s2-name', 'Fix Your English workbook');
+        box.innerHTML = '<p class="fye-kicker">Workbook for Chinese speakers <span class="fye-zhk" lang="zh-Hans">中文母语者英语纠错练习册</span></p>'
+          + '<p><b>Fix Your English</b>：60 个中文母语者常犯的英语错误 + 中文解析 + 240 道 A2–C1 练习题与答案 + 30 天学习计划（PDF + 手机阅读版）。</p>'
+          + '<p class="el-trust-line">One-time $6.99 · Instant PDF download · 7-day refund · Secure Stripe checkout (shown as BeLikeNative / AUTOM8 LLC, our parent company).</p>'
+          + '<div class="fye-actions"><a id="cta-fye_' + src + '" data-checkout="fix-your-english" class="btn btn-primary" href="https://shop.englishlearner.org/buy/fix-your-english?src=' + encodeURIComponent(src) + '" onclick="window.elTrack &amp;&amp; window.elTrack(\'cta_click\',{cta_id:\'fye_' + src + '\',cta:\'fye\',src:\'' + src + '\',placement:\'top\'})">Get the workbook · US$6.99</a>'
+          + '<a class="fye-more" href="/fix-your-english/" onclick="window.elTrack &amp;&amp; window.elTrack(\'cta_click\',{cta_id:\'fye_page_' + src + '\',cta:\'fye_page\',src:\'' + src + '\'})">See what is inside</a></div>';
+      }
+    }
+    var groups = document.querySelectorAll('[data-el-cefr-pills]');
+    if (!groups.length) { return; }
+    var saved = 'B1';
+    try {
+      var p = String(window.localStorage.getItem('el_cefr_pick') || '').trim().toUpperCase();
+      if (CEFR_LEVELS.indexOf(p) >= 0) { saved = p; }
+    } catch (e) {}
+    function applyPick(lv) {
+      for (var g = 0; g < groups.length; g++) {
+        var btns = groups[g].querySelectorAll('[data-cefr-pick]');
+        for (var b = 0; b < btns.length; b++) {
+          btns[b].setAttribute('aria-pressed', btns[b].getAttribute('data-cefr-pick') === lv ? 'true' : 'false');
+        }
+        var host = groups[g].closest('[data-el-cefr-box]');
+        var cta = host ? host.querySelector('[data-el-cefr-btn]') : null;
+        if (cta && !cta.getAttribute('data-cefr-locked')) {
+          cta.textContent = 'Get my ' + lv + ' CEFR report — $4.99';
+        }
+      }
+    }
+    applyPick(saved);
+    for (var g2 = 0; g2 < groups.length; g2++) {
+      groups[g2].addEventListener('click', function (ev) {
+        var btn = ev.target && ev.target.closest ? ev.target.closest('[data-cefr-pick]') : null;
+        if (!btn) { return; }
+        var lv = String(btn.getAttribute('data-cefr-pick') || '').toUpperCase();
+        if (CEFR_LEVELS.indexOf(lv) < 0) { return; }
+        try { window.localStorage.setItem('el_cefr_pick', lv); } catch (e) {}
+        applyPick(lv);
+      });
+    }
+  }
 
   function gaIds() {
     var c = document.cookie;
@@ -443,6 +509,12 @@
     var buyGone = false;
     window.addEventListener('pageshow', function () { buyGone = false; });
     document.addEventListener('click', function (e) {
+      var cefr = e.target && e.target.closest ? e.target.closest('a[href^="https://buy.stripe.com/5kQ4gA6Eq3Fu0tv6IJ43S3U"]') : null;
+      if (cefr) {
+        var cref = (cefr.href.match(/[?&]client_reference_id=([^&#]+)/) || [])[1] || '';
+        window.elTrack('begin_checkout', { product: 'el_cefr_report', price: 4.99, currency: 'USD', value: 4.99, items: [CEFR_ITEM], src: cref, cta_id: (cefr.id || '').replace(/^cta-/, '') || 'el_cefr_report' });
+        return;
+      }
       var a = e.target && e.target.closest ? e.target.closest('a[href^="https://shop.englishlearner.org/buy/"]') : null;
       if (!a) { return; }
       var plainClick = e.button === 0 && !(e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) && a.target !== '_blank';
@@ -494,7 +566,7 @@
         body: JSON.stringify({ email: email, offer_id: offer, page: location.href, price: price, hp: '' }) })
         .then(function (r) { return r.ok ? r.json().catch(function () { return {}; }) : Promise.reject(r.status); })
         .then(function () {
-          if (msg) { msg.textContent = 'Check your inbox to confirm.'; }
+          if (msg) { msg.textContent = 'Saved. We will send updates when available.'; }
           if (typeof window.gtag === 'function' && window.elTrack) {
             window.elTrack('generate_lead', { site: 'englishlearner.org', offer_id: offer, price: parseFloat(price), currency: 'USD' });
           }
@@ -517,6 +589,7 @@
     wireToolUse();
     wireSupport();
     wireCheckout();
+    wireGlobalOffers();
     wireNotReady();
     if (!isProduction || isInternal()) { dropReserve(); return; }
     var choice = readChoice();

@@ -1,6 +1,7 @@
-/* Sprint 2026-11-15 (data-cro sprint-20261115-el-top): top-of-page workbook offer.
+/* Sprint 2026-11-15 / Sprint 9 E9: top-of-page offer view tracking.
+   Reads dynamic data-s2-product, data-s2-price, data-s2-name at fire time (after any isChinese() swap).
    offer_view fires once per page, only after a real scroll, pointer, touch or key input, and only when the block
-   is at least half visible. cta_click is sent by the inline onclick; begin_checkout by site.js on the shop link.
+   is at least half visible. cta_click is sent by the inline onclick; begin_checkout by site.js on the buy link.
    All events go through window.elTrack, so GA stays on the production host only. */
 (function () {
   var box = document.querySelector('[data-s2-offer]');
@@ -9,8 +10,12 @@
   function fire(reason) {
     if (sent || !acted || !seen || !window.elTrack) { return; }
     sent = true;
-    window.elTrack('offer_view', { site: 'englishlearner.org', product: 'Fix Your English workbook', offer_id: box.getAttribute('data-s2-offer'),
-      price: 6.99, value: 6.99, currency: 'USD', items: [{ item_id: 'fye-v1', item_name: 'Fix Your English workbook', price: 6.99, quantity: 1 }],
+    var productId = box.getAttribute('data-s2-product') || 'fye-v1';
+    var productName = box.getAttribute('data-s2-name') || (productId === 'el_cefr_report' ? 'CEFR Level Report + 4-Week English Study Plan' : 'Fix Your English workbook');
+    var price = parseFloat(box.getAttribute('data-s2-price'));
+    if (!isFinite(price)) { price = productId === 'el_cefr_report' ? 4.99 : 6.99; }
+    window.elTrack('offer_view', { site: 'englishlearner.org', product: productId, offer_id: box.getAttribute('data-s2-offer'),
+      price: price, value: price, currency: 'USD', items: [{ item_id: productId, item_name: productName, price: price, quantity: 1 }],
       placement: 'top', interaction: reason });
   }
   function act(e) {

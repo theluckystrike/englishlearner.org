@@ -8,7 +8,7 @@
 <meta name="robots" content="noindex, nofollow">
 <link rel="canonical" href="https://englishlearner.org/cefr-report/">
 <link rel="stylesheet" href="/assets/site.css?v=13-cro-20261106">
-<script src="/assets/site.js?v=12" defer></script>
+<script src="/assets/site.js?v=13" defer></script>
 <style>
 .cr{max-width:720px;margin:0 auto;padding:32px 16px 56px;line-height:1.6}
 .cr h1{font-size:clamp(26px,5vw,36px);line-height:1.2;margin:0 0 10px}
@@ -76,20 +76,33 @@
     $('scores').hidden = false;
     return mm[1];
   }
-  function check(tries) {
-    var lv = ''; try { lv = (new URLSearchParams(location.search)).get('level') || ''; } catch (_) {}
+  function check(tries, overrideLv) {
+    var urlLv = ''; try { urlLv = (new URLSearchParams(location.search)).get('level') || ''; } catch (_) {}
+    var lv = overrideLv || urlLv;
     fetch(API + encodeURIComponent(ref) + (lv ? '&level=' + encodeURIComponent(lv) : ''), { cache: 'no-store', credentials: 'omit' })
       .then(function (r) { return r.json().catch(function () { return null; }); })
       .then(function (j) {
-        if (j && !j.ok && j.retry && tries < 8) { say('Your payment is coming through. This page checks again by itself in a few seconds.'); setTimeout(function () { check(tries + 1); }, 5000); return; }
+        if (j && !j.ok && j.retry && tries < 8) { say('Your payment is coming through. This page checks again by itself in a few seconds.'); setTimeout(function () { check(tries + 1, overrideLv); }, 5000); return; }
         if (!j || !j.ok || !j.download) { say((j && j.reason) || 'Stripe did not confirm this payment. Email lipmichal@gmail.com with your receipt.', true); return; }
         try { localStorage.setItem(KEY, ref); } catch (_) {}
+        var hasTestRef = /^(pre-a1|a1|a2|b1|b2|c1|c2)_([0-5]{6})$/.test(String(j.client_reference_id || '').toLowerCase());
+        var picked = '';
+        if (!lv && !hasTestRef) {
+          try { picked = String(localStorage.getItem('el_cefr_pick') || '').trim().toLowerCase(); } catch (_) {}
+          if (picked && LVS.indexOf(picked) >= 0 && picked !== String(j.level || '').toLowerCase()) {
+            check(0, picked);
+            return;
+          }
+        }
         var fromTest = scores(j.client_reference_id);
         var label = j.level === 'pre-a1' ? 'starting A1' : String(j.level || '').toUpperCase();
         say('Payment confirmed. Your ' + label + ' report is ready.');
         $('dl').href = j.download; $('dl').setAttribute('download', j.filename);
-        $('lvline').textContent = fromTest ? 'Your test result: ' + label + '.' : 'No test result came with this payment, so this is the ' + label + ' report. Pick your level below if it is different.';
+        $('lvline').textContent = fromTest
+          ? 'Your test result: ' + label + '.'
+          : (overrideLv || picked ? 'Your chosen level: ' + label + '. Pick another level below if you want a different PDF.' : 'No test result came with this payment, so this is the ' + label + ' report. Pick your level below if it is different.');
         var o = $('other');
+        o.textContent = '';
         LVS.forEach(function (l) {
           var a = document.createElement('a'); a.href = '?session_id=' + encodeURIComponent(ref) + '&level=' + l;
           a.textContent = l === 'pre-a1' ? 'starting A1' : l.toUpperCase(); o.appendChild(a); o.appendChild(document.createTextNode(' '));

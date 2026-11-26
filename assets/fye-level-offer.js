@@ -123,8 +123,9 @@
 
   function card(level, answers, e) {
     e = e || env();
-    if (!showFor(level)) { return ''; }
-    var zh = isChinese(e), v = variant(level);
+    /* Sprint 9 E9: Do not inject the competing $6.99 Chinese workbook card above #el-cefr-offer when !isChinese(). */
+    if (!showFor(level) || !isChinese(e)) { return ''; }
+    var zh = true, v = variant(level);
     var L = level >= 0 ? LEVELS[level] : 'below A1', P = planLevel(level), g = gaps(answers, Math.max(level, 0));
     var src = 'level-result-' + (zh ? 'zh' : 'en');
     var rows = g.map(function (x) {
@@ -169,9 +170,10 @@
   /* offer_view fires once, only after a real interaction: the visitor answered the whole test (the card exists only then)
      AND half of the card is on screen. GA4 consent and the hostname allowlist are handled inside elTrack / site.js. */
   function wire(container, level, e) {
+    e = e || env();
+    if (!isChinese(e)) { return false; }
     var el = container && container.querySelector('[data-fye="level-result"]');
     if (!el) { return false; }
-    e = e || env();
     var src = 'level-result-' + (isChinese(e) ? 'zh' : 'en');
     var sent = false, p = { level: level >= 0 ? LEVELS[level] : 'below A1', lang: lang(e), sku: 'fye-v1', placement: src, variant: variant(level), interaction: 'test_complete',
       currency: 'USD', value: PRICE, items: [{ item_id: 'fye-v1', item_name: 'Fix Your English workbook', price: PRICE, quantity: 1 }] };
