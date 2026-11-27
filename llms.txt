@@ -47,6 +47,18 @@
 - [Canada CLB to CEFR & IELTS Converter](https://englishlearner.org/tools/canada-clb-to-cefr/): Convert CLB 1–10 to CEFR A1–C2, IELTS General Training, CELPIP, and Express Entry readiness.
 - [EU Blue Card CEFR & Language Calculator](https://englishlearner.org/tools/europe-blue-card-cefr/): Compare workplace English CEFR expectations and PR local-language rules across 6 EU countries.
 
+## Interactive Exam Comparison & CEFR Cheat-Sheet Hubs (Free)
+- [IELTS vs TOEFL vs Duolingo Score Chart (2026 CEFR Table)](https://englishlearner.org/tools/ielts-vs-toefl-vs-duolingo-score-chart/): Compare IELTS (4.0–9.0), TOEFL iBT (0–120), and Duolingo English Test (10–160) scores side by side by CEFR A1–C2, plus a 1-click study checklist.
+- [CEFR Levels A1 to C2 Complete Chart (Hours, Vocab & Exams)](https://englishlearner.org/tools/cefr-levels-a1-to-c2-complete-chart/): Interactive CEFR A1–C2 chart: guided study hours, word families, IELTS/TOEFL/DET/Cambridge equivalents, and can-do benchmarks for every band.
+- [Cambridge Scale to IELTS & TOEFL Chart (120–230 to CEFR)](https://englishlearner.org/tools/cambridge-scale-to-ielts-toefl-chart/): Convert Cambridge English Scale (120–230) across A2 Key, B1 Preliminary, B2 First, C1 Advanced, and C2 Proficiency to IELTS, TOEFL, and CEFR.
+- [English Requirements by Country 2026 (Visa & Study Chart)](https://englishlearner.org/tools/english-proficiency-requirements-by-country-2026/): Compare 2026 English proficiency minimums (CEFR, IELTS, TOEFL, PTE, DET) for study and work visas in the UK, Canada, Australia, USA, Germany & Ireland.
+- [B2 vs C1 English Level Comparison (Grammar, Vocab & Exams)](https://englishlearner.org/tools/b2-vs-c1-english-level-comparison/): Exact differences between CEFR B2 (Upper-Intermediate) and C1 (Advanced): IELTS/TOEFL scores, grammar structures, vocabulary size, and study hours.
+- [IELTS 7 vs 8 Band Descriptors Chart (Writing & Speaking)](https://englishlearner.org/tools/ielts-7-vs-8-band-descriptors-chart/): Side-by-side IELTS Band 7.0 vs 8.0 rubric across Writing and Speaking criteria (Task Response, Cohesion, Lexical Resource, Grammar) with CEFR mapping.
+- [TOEFL 100 Equivalent in IELTS, Duolingo & CEFR (2026)](https://englishlearner.org/tools/toefl-100-equivalent-ielts-duolingo/): See what TOEFL iBT 100 equals in IELTS (7.0–7.5), Duolingo (135–140), Cambridge (185–191), and CEFR C1—plus full 60–120 score concordance.
+- [CEFR Grammar Checklist A1 to C2 (Interactive Mastery Map)](https://englishlearner.org/tools/cefr-grammar-checklist-a1-to-c2/): Filterable CEFR A1–C2 grammar checklist covering tenses, conditionals, clauses, inversion, and register—with 1-click copyable study plan.
+- [CEFR Vocabulary Word Count by Level (A1–C2 Reading Chart)](https://englishlearner.org/tools/cefr-vocabulary-word-count-by-level/): How many English words do you need for A1, A2, B1, B2, C1, and C2? Interactive word-family count, text coverage %, and exam score equivalents.
+- [Fastest Path B1 to B2 English Study Schedule (12-Week Plan)](https://englishlearner.org/tools/fastest-path-b1-to-b2-study-schedule/): Week-by-week B1 to B2 English study schedule (200 guided hours): daily 45-min blocks, grammar milestones, IELTS/TOEFL targets, and 1-click checklist.
+
 ## CEFR Level Study Plans (Free Guides)
 - [CEFR Levels Explained (A1–C2)](https://englishlearner.org/lessons/cefr-levels/): Plain-English breakdown of all six CEFR levels and what to study at each stage.
 - [A1 to A2 English Study Plan](https://englishlearner.org/lessons/a1-to-a2-study-plan/): Structured 25-minute daily roadmap from beginner to elementary English.
