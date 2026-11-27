@@ -30,6 +30,23 @@
 - [English Vocabulary Test](https://englishlearner.org/tools/english-vocabulary-test/): 5-question 60-second A2–C1 vocabulary-in-context level check.
 - [English Prepositions Quiz](https://englishlearner.org/tools/prepositions-quiz/): 5-question 60-second quiz on in/on/at, deadlines (by vs. until), and fixed collocations.
 
+## Interactive Score-to-CEFR Converters & Study Calculators (Free)
+- [IELTS Band to CEFR Converter](https://englishlearner.org/tools/ielts-band-to-cefr/): Interactive slider converting IELTS 4.0–9.0 to CEFR A2–C2, TOEFL iBT, Duolingo, and Cambridge Scale.
+- [TOEFL iBT to CEFR Converter](https://englishlearner.org/tools/toefl-ibt-to-cefr/): Interactive converter from TOEFL iBT (0–120) to CEFR A1–C2, 2026 TOEFL 1–6 band, IELTS, and DET.
+- [Duolingo English Test to CEFR Converter](https://englishlearner.org/tools/duolingo-english-test-to-cefr/): Interactive DET 10–160 slider mapping to CEFR A1–C2, IELTS, and TOEFL iBT.
+- [Cambridge B2 First (FCE) Score Calculator](https://englishlearner.org/tools/cambridge-b2-first-score/): Convert FCE 140–190 scores into Grade A/B/C, CEFR B1–C1, and IELTS/TOEFL equivalents.
+- [Cambridge C1 Advanced (CAE) Score Calculator](https://englishlearner.org/tools/cambridge-c1-advanced-score/): Convert CAE 160–210 scores into Grade A/B/C, CEFR B2–C2, and IELTS/TOEFL equivalents.
+- [TOEIC Score to CEFR Converter](https://englishlearner.org/tools/toeic-score-to-cefr/): Convert TOEIC Listening & Reading (120–990) to official ETS CEFR A1–C1 and workplace tiers.
+- [PTE Academic to CEFR Converter](https://englishlearner.org/tools/pte-academic-to-cefr/): Convert PTE Academic (10–90) to Pearson CEFR A1–C2, IELTS, TOEFL, and DET equivalents.
+- [CEFR Vocabulary Size Calculator](https://englishlearner.org/tools/cefr-vocabulary-size-calculator/): Convert known English word families (500–12,000+) to CEFR A1–C2 and text coverage %.
+- [CEFR Study Hours & Timeline Calculator](https://englishlearner.org/tools/cefr-study-hours-calculator/): Calculate guided hours, weeks, and months to move between any two CEFR levels.
+- [IELTS Writing Band Estimator](https://englishlearner.org/tools/ielts-writing-band-estimator/): 4-criterion IELTS Writing calculator (TR, CC, LR, GRA) with official 0.5 rounding and bottleneck finder.
+- [TOEFL Speaking Score Converter](https://englishlearner.org/tools/toefl-speaking-score-converter/): Convert TOEFL iBT Speaking (0–30) to ETS CEFR A2–C2, IELTS Speaking, and TA readiness.
+- [English Level for Remote Jobs Calculator](https://englishlearner.org/tools/english-level-for-remote-jobs/): Benchmark your CEFR level against 6 international remote job tracks (engineering, support, PM, marketing, sales).
+- [UK Visa CEFR Requirements Calculator](https://englishlearner.org/tools/uk-visa-cefr-requirements/): Check UKVI CEFR and SELT IELTS minimums for Skilled Worker, Student, Spouse, and ILR visas.
+- [Canada CLB to CEFR & IELTS Converter](https://englishlearner.org/tools/canada-clb-to-cefr/): Convert CLB 1–10 to CEFR A1–C2, IELTS General Training, CELPIP, and Express Entry readiness.
+- [EU Blue Card CEFR & Language Calculator](https://englishlearner.org/tools/europe-blue-card-cefr/): Compare workplace English CEFR expectations and PR local-language rules across 6 EU countries.
+
 ## CEFR Level Study Plans (Free Guides)
 - [CEFR Levels Explained (A1–C2)](https://englishlearner.org/lessons/cefr-levels/): Plain-English breakdown of all six CEFR levels and what to study at each stage.
 - [A1 to A2 English Study Plan](https://englishlearner.org/lessons/a1-to-a2-study-plan/): Structured 25-minute daily roadmap from beginner to elementary English.

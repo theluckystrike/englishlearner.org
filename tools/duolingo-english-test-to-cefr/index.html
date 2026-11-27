@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Duolingo English Test to CEFR Converter (10–160)</title>
+<script id="el-ads-likely">/* Reserve the top ad space before first paint when the site.js gate will probably load ads. */(function(){try{var h=location.hostname,d=document.documentElement,z="";var ADS_APPROVED=false;if(!ADS_APPROVED)return;if(h!=="englishlearner.org"&&h!=="www.englishlearner.org")return;var ls=window.localStorage,c=ls.getItem("el_consent_v2")||(ls.getItem("el_ads_consent")==="denied"?"denied":"");if(/[?&]el_internal=1/.test(location.search)||(ls.getItem("el_internal")==="1"&&!/[?&]el_internal=0/.test(location.search))||c==="denied")return;try{z=Intl.DateTimeFormat().resolvedOptions().timeZone||""}catch(e){}var eu=!z||/^(Europe|Etc)\//.test(z)||" Atlantic/Reykjavik Atlantic/Canary Atlantic/Madeira Atlantic/Azores Atlantic/Faroe Atlantic/Jan_Mayen Arctic/Longyearbyen Asia/Nicosia Asia/Famagusta Africa/Ceuta America/Cayenne America/Guadeloupe America/Martinique America/Marigot America/St_Barthelemy Indian/Reunion Indian/Mayotte GB GB-Eire Eire Poland Portugal Iceland CET EET WET MET UTC GMT UCT Universal Zulu ".indexOf(" "+z+" ")>=0;if(c==="granted"||!eu)d.className+=" ads-likely"}catch(e){}})();</script>
+<meta name="description" content="Convert any Duolingo English Test (DET) score from 10 to 160 into CEFR A1–C2, IELTS bands, TOEFL iBT equivalents, and study targets.">
+<link rel="canonical" href="https://englishlearner.org/tools/duolingo-english-test-to-cefr/">
+<meta name="google-adsense-account" content="ca-pub-2241192243363112">
+<meta property="og:title" content="Duolingo English Test to CEFR Converter (10–160)">
+<meta property="og:description" content="Convert any Duolingo English Test (DET) score from 10 to 160 into CEFR A1–C2, IELTS bands, TOEFL iBT equivalents, and study targets.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://englishlearner.org/tools/duolingo-english-test-to-cefr/">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Duolingo English Test to CEFR Converter (10–160)", "url": "https://englishlearner.org/tools/duolingo-english-test-to-cefr/", "description": "Convert any Duolingo English Test (DET) score from 10 to 160 into CEFR A1–C2, IELTS bands, TOEFL iBT equivalents, and study targets.", "applicationCategory": "EducationalApplication", "operatingSystem": "Web", "inLanguage": "en", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Person", "name": "Michael Lip", "url": "https://englishlearner.org/about/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What CEFR level is Duolingo 120?", "acceptedAnswer": {"@type": "Answer", "text": "A Duolingo English Test score of 120 sits at the top of CEFR B2 (comparable to IELTS 6.5 and TOEFL iBT 86–92)."}}, {"@type": "Question", "name": "What DET score equals CEFR C1?", "acceptedAnswer": {"@type": "Answer", "text": "Duolingo English Test scores of 130 to 150 map to CEFR C1 (Advanced), roughly equal to IELTS 7.0–8.0."}}, {"@type": "Question", "name": "Is Duolingo 115 enough for university?", "acceptedAnswer": {"@type": "Answer", "text": "Many English-taught undergraduate programs accept DET 105–115 (CEFR B2), while selective graduate programs typically ask for 120–130+."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://englishlearner.org/"}, {"@type": "ListItem", "position": 2, "name": "Practice", "item": "https://englishlearner.org/tools/"}, {"@type": "ListItem", "position": 3, "name": "Duolingo Test to CEFR", "item": "https://englishlearner.org/tools/duolingo-english-test-to-cefr/"}]}</script>
+<script src="/assets/site.js?v=14" defer></script>
+<meta property="og:image:alt" content="English Learner free lessons and practice">
+<link rel="stylesheet" href="/assets/tool.css">
+<link rel="stylesheet" href="/assets/site.css?v=13-cro-20261106">
+<link rel="stylesheet" href="/assets/fye-cta.css?v=6">
+<style>.s12-calc{max-width:760px;margin:18px 0 22px;padding:20px;border:1px solid var(--color-border,#d6d3d1);border-radius:12px;background:var(--color-surface,#fafaf9)}
+.s12-controls{display:grid;gap:14px;margin:0 0 18px}
+.s12-field{display:grid;gap:6px}
+.s12-label-row{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px}
+.s12-label-row label{font:700 15px/1.3 var(--font-ui,inherit);color:var(--color-text,#1c1917)}
+.s12-val-pill{font:700 16px/1.2 var(--font-ui,inherit);padding:4px 10px;border-radius:999px;background:var(--color-accent,#1c1917);color:#fff}
+.s12-slider-row{display:flex;align-items:center;gap:12px}
+.s12-slider-row input[type="range"]{flex:1;min-width:0;accent-color:var(--color-accent,#1c1917);cursor:pointer;height:28px}
+.s12-num{width:88px;padding:7px 10px;border:1px solid var(--color-control-border,#a8a29e);border-radius:6px;background:var(--color-bg,#fff);color:var(--color-text,#1c1917);font:600 15px/1.2 var(--font-ui,inherit)}
+.s12-select{width:100%;padding:9px 12px;border:1px solid var(--color-control-border,#a8a29e);border-radius:6px;background:var(--color-bg,#fff);color:var(--color-text,#1c1917);font:600 15px/1.3 var(--font-ui,inherit)}
+.s12-subgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.s12-output{padding:16px;border:2px solid var(--color-accent,#1c1917);border-radius:10px;background:var(--color-bg,#fff)}
+.s12-cefr-row{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin:0 0 12px}
+.s12-cefr-badge{display:inline-flex;align-items:center;justify-content:center;min-width:62px;padding:8px 14px;border-radius:8px;background:var(--color-accent,#1c1917);color:#fff;font:800 24px/1 var(--font-ui,inherit);letter-spacing:.02em}
+.s12-cefr-meta h2{margin:0 0 3px;font-size:19px;line-height:1.25}
+.s12-cefr-meta p{margin:0;font-size:14px;color:var(--color-secondary,#57534e)}
+.s12-equiv-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(135px,1fr));gap:10px;margin:12px 0}
+.s12-stat{padding:10px 12px;border:1px solid var(--color-border,#e7e5e4);border-radius:8px;background:var(--color-surface,#fafaf9)}
+.s12-stat-k{display:block;font:600 12px/1.2 var(--font-ui,inherit);text-transform:uppercase;letter-spacing:.04em;color:var(--color-secondary,#57534e);margin:0 0 4px}
+.s12-stat-v{display:block;font:700 16px/1.25 var(--font-ui,inherit);color:var(--color-text,#1c1917)}
+.s12-milestone{margin:12px 0 0;padding:12px 14px;border-radius:8px;background:var(--color-surface-alt,#f5f5f4);border-left:4px solid var(--color-accent,#1c1917);font-size:14px;line-height:1.5}
+.s12-milestone strong{color:var(--color-text,#1c1917)}
+.s12-status-ok{display:inline-block;padding:3px 9px;border-radius:999px;background:#dcfce7;color:#14532d;font:700 13px/1.3 var(--font-ui,inherit);margin-left:6px}
+.s12-status-gap{display:inline-block;padding:3px 9px;border-radius:999px;background:#fef3c7;color:#78350f;font:700 13px/1.3 var(--font-ui,inherit);margin-left:6px}
+.s12-more{max-width:760px;margin:24px 0}
+.s12-more ul{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:8px 0 0}
+.s12-more a{display:inline-block;padding:6px 12px;border:1px solid var(--color-border,#d6d3d1);border-radius:999px;font-size:14px;text-decoration:none}
+.s12-more a:hover{border-color:var(--color-accent,#1c1917);text-decoration:underline}
+.s12-table-wrap{max-width:760px;overflow-x:auto;margin:12px 0 0}
+.s12-table{width:100%;border-collapse:collapse;font-size:14px}
+.s12-table th,.s12-table td{padding:8px 10px;border-bottom:1px solid var(--color-border,#e7e5e4);text-align:left}
+.s12-table th{font-weight:700;background:var(--color-surface,#fafaf9)}</style>
+<link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/img/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png" sizes="180x180">
+<meta property="og:image" content="https://englishlearner.org/assets/og/tools-ielts-toefl-estimator.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script src="/assets/support-v3.js?v=3" defer></script>
+</head>
+<body class="el-page">
+<!-- shared-header-start -->
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="el-top"><div class="el-top-inner"><a class="el-brand" href="/" aria-label="English Learner home"><svg class="brand-icon" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true" focusable="false"><rect class="bi-bg" width="32" height="32" rx="4"/><path class="bi-ink" d="M7 8.5c3.3-.9 6.3-.2 9 2.1 2.7-2.3 5.7-3 9-2.1v15c-3.3-.9-6.3-.2-9 2.1-2.7-2.3-5.7-3-9-2.1z M16 10.6v15 M10 12.5c1.3 0 2.3.4 3.5 1.1 M18.5 13.6c1.2-.7 2.2-1.1 3.5-1.1" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="brand-name">English Learner</span></a><nav class="el-nav" aria-label="Main navigation"><a href="/lessons/">Lessons</a><a href="/tools/" aria-current="true">Practice</a><a id="cta-nav_level_test" href="/tools/level-assessment/" class="nav-wide" onclick="window.elTrack &amp;&amp; window.elTrack('cta_click',{cta_id:'nav_level_test'})">Level test</a><a id="cta-fye_page_nav" href="/fix-your-english/" class="nav-wide" onclick="window.elTrack &amp;&amp; window.elTrack('cta_click',{cta_id:'fye_page_nav',cta:'fye_page',src:'nav'})">Workbook</a><a href="/about/" class="nav-wide">About</a></nav></div></header>
+<!-- shared-header-end -->
+<main class="tool-page public-tool" id="main">
+<nav aria-label="Breadcrumb" class="breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/tools/">Practice</a></li><li aria-current="page">Duolingo Test to CEFR</li></ol></nav>
+<h1>Duolingo English Test to CEFR converter</h1>
+<p class="lead">Slide your Duolingo English Test score (10–160) to see your exact CEFR band, official IELTS and TOEFL iBT concordance, and next milestone.</p>
+<p class="helper"><span class="badge">DET 10–160 · Instant CEFR</span> Instant calculation in your browser. No account needed.</p>
+<section class="short-answer" aria-label="Short answer"><p>On the Duolingo English Test scale (10–160), 10–55 is A1–A2, 60–85 is B1, 90–115 is B2 (low to mid), 120–125 is high B2, 130–150 is C1, and 155–160 is C2.</p><p class="updated">Updated 2026-11-27</p></section>
+<div class="ad-slot" data-ad-pos="top" hidden><span class="ad-label">Advertisements</span></div>
+
+<section class="s12-calc" id="s12Calc" aria-label="Interactive score to CEFR converter">
+<div class="s12-controls">
+<div class="s12-field"><div class="s12-label-row"><label for="s12Range">Your Duolingo English Test score (10–160)</label><span class="s12-val-pill" id="s12ValPill">DET 115</span></div><div class="s12-slider-row"><input id="s12Range" type="range" min="10" max="160" step="5" value="115" aria-label="Duolingo English Test score"><input id="s12Num" class="s12-num" type="number" min="10" max="160" step="5" value="115" aria-label="DET score number"></div></div>
+</div>
+<div class="s12-output" role="status" aria-live="polite">
+<div class="s12-cefr-row">
+<span class="s12-cefr-badge" id="s12CefrBadge">B2</span>
+<div class="s12-cefr-meta">
+<h2 id="s12CefrHeading">CEFR B2</h2>
+<p id="s12CefrSub">Adjust the slider above to update your CEFR conversion live.</p>
+</div>
+</div>
+<div class="s12-equiv-grid">
+<div class="s12-stat"><span class="s12-stat-k">IELTS Equivalent</span><span class="s12-stat-v" id="s12Eq1">—</span></div>
+<div class="s12-stat"><span class="s12-stat-k">TOEFL iBT</span><span class="s12-stat-v" id="s12Eq2">—</span></div>
+<div class="s12-stat"><span class="s12-stat-k">Duolingo (DET)</span><span class="s12-stat-v" id="s12Eq3">—</span></div>
+<div class="s12-stat"><span class="s12-stat-k" id="s12Eq4K">Benchmark</span><span class="s12-stat-v" id="s12Eq4V">—</span></div>
+</div>
+<p class="s12-milestone" id="s12Milestone"><strong>Next study milestone:</strong> Adjust the controls above to see your tailored next target.</p>
+</div>
+</section>
+
+<aside class="fye fye-top" id="s12CefrOffer" data-cro="sprint-20261127-s12-el-duolingo-english-test-to-cefr" data-el-global-strip="duolingo-english-test-to-cefr" data-el-zh-swap="1" data-s2-offer="el-cefr-duolingo-english-test-to-cefr" data-s2-product="el_cefr_report" data-s2-price="4.99" data-s2-name="CEFR Level Report + 4-Week English Study Plan" data-el-cefr-box="1" aria-label="CEFR Level Report offer">
+<p class="fye-kicker">Global PDF Study Guide · A1 to C2</p>
+<p><b>CEFR Level Report + 4-Week English Study Plan (PDF)</b> — tailored for <span data-cefr-lv>B2</span>: a clear breakdown of what to fix next, target practice questions with explanations, and a 25-minute/day study roadmap.</p>
+<div class="el-cefr-pills" data-el-cefr-pills role="group" aria-label="Choose your CEFR level"><span class="el-cefr-pills-label">Pick level:</span><button type="button" class="el-cefr-pill" data-cefr-pick="A1" aria-pressed="false">A1</button><button type="button" class="el-cefr-pill" data-cefr-pick="A2" aria-pressed="false">A2</button><button type="button" class="el-cefr-pill" data-cefr-pick="B1" aria-pressed="false">B1</button><button type="button" class="el-cefr-pill" data-cefr-pick="B2" aria-pressed="true">B2</button><button type="button" class="el-cefr-pill" data-cefr-pick="C1" aria-pressed="false">C1</button><button type="button" class="el-cefr-pill" data-cefr-pick="C2" aria-pressed="false">C2</button></div>
+<p class="el-trust-line">One-time $4.99 · Instant PDF report · Refund guarantee · Secure Stripe checkout shown as BeLikeNative / AUTOM8 LLC.</p>
+<div class="fye-actions">
+<button type="button" id="cta-el_cefr_duolingo-english-test-to-cefr" data-el-cefr-btn="1" data-cefr-cta-tpl="Get my {LV} CEFR report — $4.99" data-checkout="https://buy.stripe.com/5kQ4gA6Eq3Fu0tv6IJ43S3U?client_reference_id=s12_el_duolingo-english-test-to-cefr" class="btn btn-primary">Get my B2 CEFR report — $4.99</button>
+<a class="fye-more" href="/tools/level-assessment/">Full 30-question CEFR level test</a>
+</div>
+<details class="el-sample-preview"><summary>Preview what's inside the $4.99 CEFR report</summary><ul><li><b>Level diagnostic:</b> what your CEFR band means across reading, grammar, vocabulary, and writing.</li><li><b>Target questions + answers:</b> high-yield items for your band and the next level up, explained clearly.</li><li><b>4-week daily schedule:</b> 25 minutes/day, 5 days/week, paired with the best free lessons on englishlearner.org.</li><li><b>Day-28 retest checklist:</b> verify your score gain before booking an official exam.</li></ul></details>
+</aside>
+
+<div class="ad-slot" data-ad-pos="mid" hidden><span class="ad-label">Advertisements</span></div>
+
+<section class="reading" aria-labelledby="table-h">
+<h2 id="table-h">Complete concordance reference table</h2>
+<div class="s12-table-wrap"><table class="s12-table"><thead><tr><th scope="col">DET Score</th><th scope="col">CEFR Level</th><th scope="col">IELTS Band</th><th scope="col">TOEFL iBT</th><th scope="col">Typical Use</th></tr></thead><tbody><tr><td>10–55</td><td>A1–A2</td><td>Below 4.0</td><td>0–35</td><td>Basic survival English</td></tr><tr><td>60–85</td><td>B1</td><td>4.0–5.0</td><td>36–60</td><td>Foundation / pathway programs</td></tr><tr><td>90–115</td><td>B2</td><td>5.5–6.0</td><td>61–85</td><td>Undergraduate admission minimum</td></tr><tr><td>120–125</td><td>B2+</td><td>6.5</td><td>86–94</td><td>Competitive bachelor&#x27;s &amp; master&#x27;s</td></tr><tr><td>130–150</td><td>C1</td><td>7.0–8.0</td><td>95–114</td><td>Top-tier graduate &amp; MBA programs</td></tr><tr><td>155–160</td><td>C2</td><td>8.5–9.0</td><td>115–120</td><td>Near-native academic mastery</td></tr></tbody></table></div>
+</section>
+
+<section class="reading" aria-labelledby="faq-h">
+<h2 id="faq-h">Frequently asked questions</h2>
+<div class="faq-list"><details class="faq-item"><summary><strong>What CEFR level is Duolingo 120?</strong></summary><p>A Duolingo English Test score of 120 sits at the top of CEFR B2 (comparable to IELTS 6.5 and TOEFL iBT 86–92).</p></details><details class="faq-item"><summary><strong>What DET score equals CEFR C1?</strong></summary><p>Duolingo English Test scores of 130 to 150 map to CEFR C1 (Advanced), roughly equal to IELTS 7.0–8.0.</p></details><details class="faq-item"><summary><strong>Is Duolingo 115 enough for university?</strong></summary><p>Many English-taught undergraduate programs accept DET 105–115 (CEFR B2), while selective graduate programs typically ask for 120–130+.</p></details></div>
+</section>
+
+<nav class="s12-more reading" aria-label="More Score-to-CEFR converters and calculators">
+<h2>More Score-to-CEFR converters &amp; calculators</h2>
+<ul><li><a href="/tools/ielts-band-to-cefr/">IELTS band to CEFR</a></li><li><a href="/tools/toefl-ibt-to-cefr/">TOEFL iBT to CEFR</a></li><li><a href="/tools/cambridge-b2-first-score/">Cambridge B2 First score</a></li><li><a href="/tools/cambridge-c1-advanced-score/">Cambridge C1 Advanced score</a></li><li><a href="/tools/toeic-score-to-cefr/">TOEIC score to CEFR</a></li><li><a href="/tools/pte-academic-to-cefr/">PTE Academic to CEFR</a></li><li><a href="/tools/cefr-vocabulary-size-calculator/">CEFR vocabulary calculator</a></li><li><a href="/tools/cefr-study-hours-calculator/">CEFR study hours calculator</a></li><li><a href="/tools/ielts-writing-band-estimator/">IELTS Writing band estimator</a></li><li><a href="/tools/toefl-speaking-score-converter/">TOEFL Speaking converter</a></li><li><a href="/tools/english-level-for-remote-jobs/">English for remote jobs</a></li><li><a href="/tools/uk-visa-cefr-requirements/">UK visa CEFR requirements</a></li><li><a href="/tools/canada-clb-to-cefr/">Canada CLB to CEFR</a></li><li><a href="/tools/europe-blue-card-cefr/">EU Blue Card CEFR</a></li></ul>
+</nav>
+
+<section class="next-step">
+<h2>Next step</h2>
+<div class="next-step-actions">
+<a class="btn btn-primary" href="/lessons/duolingo-english-test-to-cefr/">Duolingo English Test to CEFR guide</a>
+<a class="btn" href="/tools/level-assessment/">Full 30-question CEFR level test</a>
+<a class="btn" href="/tools/level-assessment/">Full 30-question level test</a>
+</div>
+</section>
+<noscript><p>Interactive slider requires JavaScript. Use the complete concordance reference table above or <a href="/lessons/duolingo-english-test-to-cefr/">read the full guide</a>.</p></noscript>
+</main>
+<script>
+(function(){
+  var CFG = {"slug": "duolingo-english-test-to-cefr", "mode": "det"};
+  var root = document.getElementById('s12Calc');
+  if (!root) return;
+
+  var CEFR_META = {
+    A1: { name: 'Beginner', ielts: '2.5–3.5', toefl: '0–31', det: '10–55', next: 'Reach A2 (100 guided hrs): master present/past simple, basic prepositions, and 1,000 high-frequency words.' },
+    A2: { name: 'Elementary', ielts: '4.0', toefl: '32–41', det: '60–75', next: 'Reach B1 (180 guided hrs): build present perfect, 1st/2nd conditionals, and 2,000+ word families.' },
+    B1: { name: 'Intermediate', ielts: '4.5–5.5', toefl: '42–71', det: '80–105', next: 'Reach B2 (200 guided hrs): fix article/tense slips, write structured paragraphs, and target 3,500+ word families.' },
+    B2: { name: 'Upper-Intermediate', ielts: '6.0–6.5', toefl: '72–94', det: '110–125', next: 'Reach C1 (220 guided hrs): sharpen complex clauses, academic hedging, natural collocations, and timed output.' },
+    C1: { name: 'Advanced', ielts: '7.0–8.0', toefl: '95–113', det: '130–150', next: 'Reach C2 (250 guided hrs): refine nuance, register control, rhetorical precision, and effortless idiom usage.' },
+    C2: { name: 'Proficiency', ielts: '8.5–9.0', toefl: '114–120', det: '155–160', next: 'Maintain C2 mastery: publish long-form writing, debate complex topics, and polish domain-specific style.' }
+  };
+
+  var CEFR_ORDER = ['A1','A2','B1','B2','C1','C2'];
+
+  function syncOffer(lv) {
+    if (CEFR_ORDER.indexOf(lv) < 0) lv = 'B2';
+    try { localStorage.setItem('el_cefr_pick', lv); } catch (e) {}
+    var box = document.getElementById('s12CefrOffer');
+    if (!box) return;
+    var pills = box.querySelectorAll('[data-cefr-pick]');
+    for (var i = 0; i < pills.length; i++) {
+      pills[i].setAttribute('aria-pressed', pills[i].getAttribute('data-cefr-pick') === lv ? 'true' : 'false');
+    }
+    var lvSpans = box.querySelectorAll('[data-cefr-lv]');
+    for (var j = 0; j < lvSpans.length; j++) { lvSpans[j].textContent = lv; }
+    var cta = box.querySelector('[data-el-cefr-btn]');
+    if (cta) {
+      var tpl = cta.getAttribute('data-cefr-cta-tpl');
+      cta.textContent = tpl ? tpl.replace('{LV}', lv) : ('Get my ' + lv + ' CEFR report — $4.99');
+    }
+  }
+
+  function renderResult(res) {
+    var lv = res.cefr;
+    var m = CEFR_META[lv] || CEFR_META.B2;
+    var badge = document.getElementById('s12CefrBadge');
+    var heading = document.getElementById('s12CefrHeading');
+    var sub = document.getElementById('s12CefrSub');
+    var eq1 = document.getElementById('s12Eq1');
+    var eq2 = document.getElementById('s12Eq2');
+    var eq3 = document.getElementById('s12Eq3');
+    var eq4k = document.getElementById('s12Eq4K');
+    var eq4v = document.getElementById('s12Eq4V');
+    var ms = document.getElementById('s12Milestone');
+
+    if (badge) badge.textContent = lv;
+    if (heading) heading.innerHTML = 'CEFR ' + lv + ' — ' + (res.headline || m.name) + (res.statusHtml || '');
+    if (sub) sub.textContent = res.sub || ('Equivalent to ' + m.name + ' English proficiency.');
+    if (eq1) eq1.textContent = res.ielts || m.ielts;
+    if (eq2) eq2.textContent = res.toefl || m.toefl;
+    if (eq3) eq3.textContent = res.det || m.det;
+    if (eq4k && res.extraLabel) eq4k.textContent = res.extraLabel;
+    if (eq4v) eq4v.textContent = res.extraVal || '—';
+    if (ms) ms.innerHTML = '<strong>Next study milestone:</strong> ' + (res.milestone || m.next);
+    syncOffer(lv);
+  }
+
+  function compute() {
+    var mode = CFG.mode;
+    if (mode === 'ielts') {
+      var v = parseFloat(document.getElementById('s12Range').value);
+      document.getElementById('s12ValPill').textContent = 'Band ' + v.toFixed(1);
+      var map = {
+        '4.0': ['B1','Low Intermediate','4.0','32–34','55–60','140–145','Push to Band 5.0 (B1+): master core past/present tenses and everyday paragraph structure.'],
+        '4.5': ['B1','Intermediate','4.5','35–45','65–75','146–153','Push to Band 5.5 (B2): eliminate basic subject-verb errors and expand academic vocabulary.'],
+        '5.0': ['B1','High Intermediate (B1+)','5.0','46–59','80–90','154–159','Push to Band 6.0 (B2): write clear 4-paragraph essays with reliable complex sentences.'],
+        '5.5': ['B2','Lower Upper-Intermediate','5.5','60–71','95–105','160–168','Push to Band 6.5 (B2+): improve coherence linkers and reduce article/preposition slips.'],
+        '6.0': ['B2','Upper-Intermediate','6.0','72–78','110–115','169–175','Push to Band 6.5–7.0: focus on error-free complex clauses and precise Task 2 arguments.'],
+        '6.5': ['B2','High Upper-Intermediate (B2+)','6.5','79–93','120–125','176–184','Break into Band 7.0 (C1): ~100 hrs targeting academic collocations, hedging, and zero-slip paragraphs.'],
+        '7.0': ['C1','Advanced','7.0','94–101','130–135','185–190','Push to Band 7.5–8.0: refine idiomatic precision and natural intonation in Speaking Part 3.'],
+        '7.5': ['C1','Strong Advanced','7.5','102–109','140–145','191–195','Push to Band 8.0+: polish subtle cohesion and rare-error academic writing.'],
+        '8.0': ['C1','High Advanced (C1+)','8.0','110–114','145–150','196–199','Push to Band 8.5 (C2): master effortless register control across abstract topics.'],
+        '8.5': ['C2','Proficiency','8.5','115–117','155','200–210','Maintain C2 proficiency with wide reading and publication-grade writing.'],
+        '9.0': ['C2','Expert / Mastery','9.0','118–120','160','211–230','Top band achieved. Maintain fluency through complex professional or academic use.']
+      };
+      var r = map[v.toFixed(1)] || map['6.5'];
+      renderResult({ cefr: r[0], headline: r[1], sub: 'IELTS Academic/General Band ' + v.toFixed(1) + ' concordance.', ielts: 'Band ' + r[2], toefl: r[3], det: r[4], extraLabel: 'Cambridge Scale', extraVal: r[5], milestone: r[6] });
+    } else if (mode === 'toefl') {
+      var t = parseInt(document.getElementById('s12Range').value, 10);
+      document.getElementById('s12ValPill').textContent = t + ' / 120';
+      var lv = t < 32 ? 'A1' : (t < 42 ? 'A2' : (t < 72 ? 'B1' : (t < 95 ? 'B2' : (t < 114 ? 'C1' : 'C2'))));
+      var b26 = t < 20 ? '1.5' : (t < 32 ? '2.0' : (t < 42 ? '2.5' : (t < 58 ? '3.0' : (t < 72 ? '3.5' : (t < 85 ? '4.0' : (t < 95 ? '4.5' : (t < 106 ? '5.0' : (t < 114 ? '5.5' : '6.0'))))))));
+      var ie = t < 32 ? '3.0–3.5' : (t < 42 ? '4.0' : (t < 55 ? '4.5–5.0' : (t < 72 ? '5.5' : (t < 82 ? '6.0' : (t < 95 ? '6.5' : (t < 102 ? '7.0' : (t < 110 ? '7.5' : (t < 115 ? '8.0' : '8.5–9.0'))))))));
+      var det = t < 32 ? '25–55' : (t < 42 ? '60–70' : (t < 72 ? '75–105' : (t < 95 ? '110–125' : (t < 114 ? '130–150' : '155–160'))));
+      var ms = t < 72 ? 'Target TOEFL 72+ (CEFR B2) for standard university entry by drilling academic listening notes and grammar accuracy.'
+        : (t < 95 ? 'Target TOEFL 95+ (CEFR C1) for competitive graduate programs: tighten Integrated Writing synthesis and 45s Speaking fluency.'
+        : (t < 114 ? 'Strong C1 score! Push Speaking & Writing above 26/30 each to clear TA and Ivy/Oxbridge cutoffs.'
+        : 'C2 mastery achieved — meets the highest global university and fellowship cutoffs.'));
+      renderResult({ cefr: lv, sub: 'ETS TOEFL iBT ' + t + '/120 mapped to CEFR ' + lv + '.', ielts: 'Band ' + ie, toefl: t + ' / 120', det: det, extraLabel: '2026 TOEFL Band', extraVal: b26 + ' / 6.0', milestone: ms });
+    } else if (mode === 'det') {
+      var d = parseInt(document.getElementById('s12Range').value, 10);
+      document.getElementById('s12ValPill').textContent = 'DET ' + d;
+      var lv = d < 45 ? 'A1' : (d < 60 ? 'A2' : (d < 90 ? 'B1' : (d < 130 ? 'B2' : (d < 155 ? 'C1' : 'C2'))));
+      var ie = d < 55 ? '3.0–3.5' : (d < 70 ? '4.0–4.5' : (d < 90 ? '5.0' : (d < 105 ? '5.5' : (d < 120 ? '6.0' : (d < 130 ? '6.5' : (d < 140 ? '7.0' : (d < 150 ? '7.5–8.0' : '8.5–9.0')))))));
+      var tf = d < 55 ? '0–35' : (d < 90 ? '36–60' : (d < 115 ? '61–84' : (d < 130 ? '85–94' : (d < 155 ? '95–114' : '115–120'))));
+      var tier = d < 90 ? 'Pathway / Foundation' : (d < 120 ? 'Standard Undergrad' : (d < 130 ? 'Competitive Grad' : 'Top-Tier Global'));
+      var ms = d < 105 ? 'Target DET 110–115 (CEFR B2) by building rapid C-test vocabulary and 3-minute speaking/writing stamina.'
+        : (d < 130 ? 'Target DET 130+ (CEFR C1): upgrade lexical variety and complex sentence accuracy on open-response tasks.'
+        : 'Excellent C1/C2 score — qualifies for virtually all DET-accepting universities worldwide.');
+      renderResult({ cefr: lv, sub: 'Duolingo English Test ' + d + '/160 official concordance.', ielts: 'Band ' + ie, toefl: tf, det: d + ' / 160', extraLabel: 'Admission Tier', extraVal: tier, milestone: ms });
+    } else if (mode === 'fce') {
+      var f = parseInt(document.getElementById('s12Range').value, 10);
+      document.getElementById('s12ValPill').textContent = 'Score ' + f;
+      var lv = f < 160 ? 'B1' : (f < 180 ? 'B2' : 'C1');
+      var grade = f >= 180 ? 'Grade A (Pass at C1)' : (f >= 173 ? 'Grade B (Pass at B2)' : (f >= 160 ? 'Grade C (Pass at B2)' : 'Level B1 Certificate'));
+      var ie = f >= 185 ? '7.0–7.5' : (f >= 180 ? '7.0' : (f >= 173 ? '6.5' : (f >= 165 ? '6.0' : (f >= 160 ? '5.5' : '4.5–5.0'))));
+      var tf = f >= 180 ? '94–105' : (f >= 173 ? '85–93' : (f >= 160 ? '72–84' : '46–71'));
+      var det = f >= 180 ? '130–140' : (f >= 173 ? '120–125' : (f >= 160 ? '100–115' : '75–95'));
+      var ms = f < 160 ? 'You need ' + (160 - f) + ' more points to pass B2 First (Grade C). Focus on Use of English Part 4 transformations and essay structure.'
+        : (f < 180 ? 'Passed at B2! ' + (180 - f) + ' more points reaches Grade A (C1). Sharpen phrasal verbs, collocations, and C1 discourse markers.'
+        : 'Grade A achieved (CEFR C1)! You are ready to prepare for Cambridge C1 Advanced (CAE).');
+      renderResult({ cefr: lv, headline: grade, sub: 'Cambridge English Scale ' + f + ' on B2 First (FCE).', ielts: 'Band ' + ie, toefl: tf, det: det, extraLabel: 'FCE Result', extraVal: grade, milestone: ms });
+    } else if (mode === 'cae') {
+      var c = parseInt(document.getElementById('s12Range').value, 10);
+      document.getElementById('s12ValPill').textContent = 'Score ' + c;
+      var lv = c < 180 ? 'B2' : (c < 200 ? 'C1' : 'C2');
+      var grade = c >= 200 ? 'Grade A (Pass at C2)' : (c >= 193 ? 'Grade B (Pass at C1)' : (c >= 180 ? 'Grade C (Pass at C1)' : 'Level B2 Certificate'));
+      var ie = c >= 200 ? '8.5–9.0' : (c >= 193 ? '7.5–8.0' : (c >= 180 ? '7.0' : (c >= 173 ? '6.5' : '5.5–6.0')));
+      var tf = c >= 200 ? '115–120' : (c >= 193 ? '105–114' : (c >= 180 ? '94–104' : '72–93'));
+      var det = c >= 200 ? '155–160' : (c >= 193 ? '140–150' : (c >= 180 ? '130–135' : '105–125'));
+      var ms = c < 180 ? 'You need ' + (180 - c) + ' more points to pass C1 Advanced (Grade C). Drill Use of English inversion, cleft sentences, and C1 essay tone.'
+        : (c < 200 ? 'Passed at C1! ' + (200 - c) + ' more points reaches Grade A (C2). Focus on nuanced lexical precision and idiomatic fluency.'
+        : 'Grade A achieved (CEFR C2)! You have reached the top of the Cambridge C1 Advanced scale.');
+      renderResult({ cefr: lv, headline: grade, sub: 'Cambridge English Scale ' + c + ' on C1 Advanced (CAE).', ielts: 'Band ' + ie, toefl: tf, det: det, extraLabel: 'CAE Result', extraVal: grade, milestone: ms });
+    } else if (mode === 'toeic') {
+      var sc = parseInt(document.getElementById('s12Range').value, 10);
+      document.getElementById('s12ValPill').textContent = 'TOEIC ' + sc;
+      var lv = sc < 225 ? 'A1' : (sc < 550 ? 'A2' : (sc < 785 ? 'B1' : (sc < 945 ? 'B2' : 'C1')));
+      var ie = sc < 225 ? '3.0' : (sc < 550 ? '3.5–4.0' : (sc < 680 ? '4.5–5.0' : (sc < 785 ? '5.5' : (sc < 860 ? '6.0' : (sc < 945 ? '6.5' : '7.0–8.0')))));
+      var tf = sc < 225 ? '10–25' : (sc < 550 ? '26–41' : (sc < 785 ? '42–71' : (sc < 945 ? '72–94' : '95–114')));
+      var det = sc < 225 ? '20–45' : (sc < 550 ? '50–70' : (sc < 785 ? '75–105' : (sc < 945 ? '110–125' : '130–150')));
+      var work = sc < 550 ? 'Basic office support' : (sc < 785 ? 'Daily operational English' : (sc < 945 ? 'Global team & client ready' : 'Executive / leadership ready'));
+      var ms = sc < 785 ? 'Target TOEIC 785 (CEFR B2 — ' + (785 - sc) + ' pts away): practice Part 5/6 business grammar and timed Part 7 multi-passage reading.'
+        : (sc < 945 ? 'Target TOEIC 945 (CEFR C1 — ' + (945 - sc) + ' pts away): tighten fast listening inference (Parts 3–4) and nuanced business collocations.'
+        : 'CEFR C1 achieved on TOEIC! Add active speaking & executive writing practice to round out all 4 skills.');
+      renderResult({ cefr: lv, sub: 'Official ETS TOEIC Listening & Reading ' + sc + '/990.', ielts: 'Band ' + ie, toefl: tf, det: det, extraLabel: 'Workplace Tier', extraVal: work, milestone: ms });
+    } else if (mode === 'pte') {
+      var p = parseInt(document.getElementById('s12Range').value, 10);
+      document.getElementById('s12ValPill').textContent = 'PTE ' + p;
+      var lv = p < 30 ? 'A1' : (p < 43 ? 'A2' : (p < 59 ? 'B1' : (p < 76 ? 'B2' : (p < 85 ? 'C1' : 'C2'))));
+      var ie = p < 30 ? '3.0–3.5' : (p < 43 ? '4.0–4.5' : (p < 51 ? '5.0' : (p < 59 ? '5.5' : (p < 66 ? '6.0–6.5' : (p < 76 ? '6.5–7.0' : (p < 85 ? '7.5–8.0' : '8.5–9.0'))))));
+      var tf = p < 30 ? '0–25' : (p < 43 ? '26–41' : (p < 59 ? '42–71' : (p < 76 ? '72–94' : (p < 85 ? '95–107' : '108–120'))));
+      var det = p < 30 ? '15–40' : (p < 43 ? '45–65' : (p < 59 ? '70–100' : (p < 76 ? '105–125' : (p < 85 ? '130–145' : '150–160'))));
+      var ms = p < 59 ? 'Target PTE 59+ (CEFR B2): build Repeat Sentence accuracy, Write From Dictation spelling, and core B2 grammar.'
+        : (p < 76 ? 'Target PTE 76+ (CEFR C1): eliminate hesitations in Read Aloud/Describe Image and sharpen Reading Fill-in-the-Blanks collocations.'
+        : 'Strong C1/C2 PTE score — meets skilled migration and top university cutoffs.');
+      renderResult({ cefr: lv, sub: 'Pearson PTE Academic ' + p + '/90 mapped to CEFR ' + lv + '.', ielts: 'Band ' + ie, toefl: tf, det: det, extraLabel: 'Pearson GSE', extraVal: p + ' / 90', milestone: ms });
+    } else if (mode === 'vocab') {
+      var w = parseInt(document.getElementById('s12Range').value, 10);
+      document.getElementById('s12ValPill').textContent = w.toLocaleString() + ' families';
+      var lv = w < 1000 ? 'A1' : (w < 2000 ? 'A2' : (w < 3500 ? 'B1' : (w < 6000 ? 'B2' : (w < 9000 ? 'C1' : 'C2'))));
+      var cov = w < 1000 ? '~70%' : (w < 2000 ? '~80%' : (w < 3500 ? '~88%' : (w < 6000 ? '~94%' : (w < 9000 ? '~97%' : '98%+'))));
+      var nextW = w < 1000 ? 1000 : (w < 2000 ? 2000 : (w < 3500 ? 3500 : (w < 6000 ? 6000 : (w < 9000 ? 9000 : 12000))));
+      var diff = Math.max(0, nextW - w);
+      var ms = diff > 0 ? ('Add ~' + diff.toLocaleString() + ' word families to hit the next CEFR band (' + nextW.toLocaleString() + '): at 15 new words/day with spaced repetition, that takes ~' + Math.ceil(diff / 105) + ' weeks.')
+        : '9,000+ word families gives 98%+ unassisted reading comprehension of novels, essays, and academic journals.';
+      renderResult({ cefr: lv, sub: w.toLocaleString() + ' English word families (~' + (w * 3).toLocaleString() + ' individual word forms).', extraLabel: 'Reading Coverage', extraVal: cov, milestone: ms });
+    } else if (mode === 'hours') {
+      var cur = document.getElementById('s12Cur').value;
+      var tgt = document.getElementById('s12Tgt').value;
+      var hrs = parseInt(document.getElementById('s12Range').value, 10);
+      document.getElementById('s12ValPill').textContent = hrs + ' hrs / week';
+      var idxC = CEFR_ORDER.indexOf(cur);
+      var idxT = CEFR_ORDER.indexOf(tgt);
+      if (idxT <= idxC) { idxT = Math.min(5, idxC + 1); document.getElementById('s12Tgt').value = CEFR_ORDER[idxT]; tgt = CEFR_ORDER[idxT]; }
+      var stepHours = [100, 180, 200, 220, 250];
+      var totalH = 0;
+      for (var k = idxC; k < idxT; k++) totalH += stepHours[k];
+      var weeks = Math.ceil(totalH / hrs);
+      var months = (weeks / 4.33).toFixed(1);
+      var mT = CEFR_META[tgt];
+      renderResult({
+        cefr: tgt,
+        headline: cur + ' → ' + tgt + ' in ~' + weeks + ' weeks',
+        sub: 'Estimated ' + totalH + ' guided study hours (~' + months + ' months at ' + hrs + ' hrs/week).',
+        ielts: 'Band ' + mT.ielts,
+        toefl: mT.toefl,
+        det: mT.det,
+        extraLabel: 'Total Guided Hours',
+        extraVal: totalH + ' hrs (' + months + ' mo)',
+        milestone: 'Split your ' + hrs + ' hrs/week into 40% active input (reading/listening), 30% targeted grammar/vocab fixes, and 30% speaking/writing output.'
+      });
+    } else if (mode === 'ielts_writing') {
+      var tr = parseFloat(document.getElementById('s12TR').value);
+      var cc = parseFloat(document.getElementById('s12CC').value);
+      var lr = parseFloat(document.getElementById('s12LR').value);
+      var gr = parseFloat(document.getElementById('s12GR').value);
+      document.getElementById('s12TRVal').textContent = tr.toFixed(1);
+      document.getElementById('s12CCVal').textContent = cc.toFixed(1);
+      document.getElementById('s12LRVal').textContent = lr.toFixed(1);
+      document.getElementById('s12GRVal').textContent = gr.toFixed(1);
+      var avg = (tr + cc + lr + gr) / 4;
+      var band = Math.round(avg * 2) / 2;
+      var lv = band < 5.5 ? 'B1' : (band < 7.0 ? 'B2' : (band < 8.5 ? 'C1' : 'C2'));
+      var pairs = [['Task Response', tr], ['Coherence & Cohesion', cc], ['Lexical Resource', lr], ['Grammar Range & Accuracy', gr]];
+      pairs.sort(function(a,b){ return a[1] - b[1]; });
+      var weak = pairs[0];
+      var tfw = band < 5.5 ? '15–18 / 30' : (band < 6.5 ? '20–22 / 30' : (band < 7.0 ? '23–24 / 30' : (band < 8.0 ? '25–27 / 30' : '28–30 / 30')));
+      var det = band < 5.5 ? '80–95' : (band < 6.5 ? '105–115' : (band < 7.0 ? '120–125' : (band < 8.0 ? '130–145' : '150–160')));
+      renderResult({
+        cefr: lv,
+        headline: 'Estimated Writing Band ' + band.toFixed(1),
+        sub: 'Raw average ' + avg.toFixed(2) + ' rounded to nearest 0.5 band (official IELTS rounding).',
+        ielts: 'Band ' + band.toFixed(1),
+        toefl: tfw + ' (Writing)',
+        det: det + ' (Literacy)',
+        extraLabel: '#1 Bottleneck',
+        extraVal: weak[0] + ' (' + weak[1].toFixed(1) + ')',
+        milestone: 'Raising ' + weak[0] + ' from ' + weak[1].toFixed(1) + ' to ' + Math.min(9, weak[1] + 1).toFixed(1) + ' is your fastest path to Band ' + Math.min(9, band + 0.5).toFixed(1) + '.'
+      });
+    } else if (mode === 'toefl_speaking') {
+      var s = parseInt(document.getElementById('s12Range').value, 10);
+      document.getElementById('s12ValPill').textContent = s + ' / 30';
+      var lv = s < 10 ? 'A1' : (s < 16 ? 'A2' : (s < 20 ? 'B1' : (s < 25 ? 'B2' : (s < 29 ? 'C1' : 'C2'))));
+      var ie = s < 10 ? '3.5' : (s < 16 ? '4.0–4.5' : (s < 20 ? '5.0–5.5' : (s < 23 ? '6.0' : (s < 25 ? '6.5' : (s < 27 ? '7.0' : (s < 29 ? '7.5–8.0' : '8.5–9.0'))))));
+      var det = s < 10 ? '15–45' : (s < 16 ? '50–70' : (s < 20 ? '75–95' : (s < 25 ? '100–120' : (s < 29 ? '125–145' : '150–160'))));
+      var ta = s >= 26 ? 'Clears most US TA cutoffs' : (s >= 23 ? 'Meets most grad admissions' : 'Below typical 23+ grad target');
+      var ms = s < 20 ? 'Target 20+ (CEFR B2): practice 45-second timed templates with clear topic sentence + 2 concrete reasons.'
+        : (s < 25 ? 'Target 25+ (CEFR C1): reduce mid-sentence pauses, improve word stress, and connect ideas smoothly in Tasks 2–4.'
+        : 'Strong C1/C2 Speaking score — maintain crisp delivery and natural pacing.');
+      renderResult({ cefr: lv, sub: 'Official ETS TOEFL iBT Speaking ' + s + '/30 mapping.', ielts: 'Speaking ' + ie, toefl: s + ' / 30', det: det + ' (Prod.)', extraLabel: 'Grad / TA Readiness', extraVal: ta, milestone: ms });
+    } else if (mode === 'remote_jobs') {
+      var role = document.getElementById('s12Role').value;
+      var idx = parseInt(document.getElementById('s12Range').value, 10) - 1;
+      var lv = CEFR_ORDER[idx];
+      document.getElementById('s12ValPill').textContent = 'CEFR ' + lv;
+      var reqs = {
+        eng: { name: 'Software Engineering', minIdx: 3, ideal: 'B2', tip: 'Focus on crisp async PR reviews, technical RFCs, and explaining trade-offs in standups.' },
+        support: { name: 'Customer Support / Success', minIdx: 3, ideal: 'B2–C1', tip: 'Drill polite de-escalation, clear written troubleshooting, and live call confidence.' },
+        design: { name: 'Design / Data Analytics', minIdx: 3, ideal: 'B2+', tip: 'Practice walking stakeholders through charts, UX rationale, and feedback sessions.' },
+        pm: { name: 'Product Management', minIdx: 4, ideal: 'C1', tip: 'Sharpen executive summaries, persuasive roadmap pitches, and rapid Q&A handling.' },
+        marketing: { name: 'Content / Growth Marketing', minIdx: 4, ideal: 'C1', tip: 'Focus on natural idiomatic copy, brand voice nuances, and persuasion.' },
+        sales: { name: 'B2B Sales / Account Exec', minIdx: 4, ideal: 'C1–C2', tip: 'Master live discovery calls, objection handling, and diplomatic negotiation.' }
+      };
+      var r = reqs[role] || reqs.eng;
+      var ok = idx >= r.minIdx;
+      var st = ok ? '<span class="s12-status-ok">Meets benchmark</span>' : '<span class="s12-status-gap">Gap: need ' + CEFR_ORDER[r.minIdx] + '+</span>';
+      var m = CEFR_META[lv];
+      renderResult({
+        cefr: lv,
+        headline: r.name,
+        statusHtml: st,
+        sub: 'Recommended benchmark for ' + r.name + ': CEFR ' + r.ideal + '.',
+        ielts: 'Band ' + m.ielts,
+        toefl: m.toefl,
+        det: m.det,
+        extraLabel: 'Role Target',
+        extraVal: 'CEFR ' + r.ideal,
+        milestone: ok ? ('You meet the English threshold for ' + r.name + '. ' + r.tip) : ('Bridge from ' + lv + ' to ' + CEFR_ORDER[r.minIdx] + ' before applying widely. ' + r.tip)
+      });
+    } else if (mode === 'uk_visa') {
+      var route = document.getElementById('s12Route').value;
+      var band = parseFloat(document.getElementById('s12Range').value);
+      document.getElementById('s12ValPill').textContent = 'IELTS ' + band.toFixed(1);
+      var routes = {
+        skilled: { name: 'Skilled Worker Visa', reqCefr: 'B1', reqIelts: 4.0, skills: 'All 4 skills (SELT)' },
+        student_deg: { name: 'Student Visa (Degree)', reqCefr: 'B2', reqIelts: 5.5, skills: 'All 4 skills (SELT)' },
+        student_sub: { name: 'Student Visa (Below Degree)', reqCefr: 'B1', reqIelts: 4.0, skills: 'All 4 skills (SELT)' },
+        spouse_init: { name: 'Spouse / Partner (Initial)', reqCefr: 'A1', reqIelts: 3.0, skills: 'Speaking & Listening' },
+        spouse_ext: { name: 'Spouse / Partner (Extension)', reqCefr: 'A2', reqIelts: 3.5, skills: 'Speaking & Listening' },
+        ilr: { name: 'Indefinite Leave to Remain (ILR)', reqCefr: 'B1', reqIelts: 4.0, skills: 'Speaking & Listening' }
+      };
+      var rt = routes[route] || routes.skilled;
+      var curLv = band < 4.0 ? 'A2' : (band < 5.5 ? 'B1' : (band < 7.0 ? 'B2' : (band < 8.5 ? 'C1' : 'C2')));
+      var ok = band >= rt.reqIelts;
+      var st = ok ? '<span class="s12-status-ok">Meets UKVI min.</span>' : '<span class="s12-status-gap">Need IELTS ' + rt.reqIelts.toFixed(1) + ' (' + rt.reqCefr + ')</span>';
+      var m = CEFR_META[curLv];
+      renderResult({
+        cefr: curLv,
+        headline: rt.name,
+        statusHtml: st,
+        sub: rt.name + ' requires CEFR ' + rt.reqCefr + ' (' + rt.skills + '). Always verify on GOV.UK.',
+        ielts: 'Band ' + band.toFixed(1),
+        toefl: m.toefl,
+        det: m.det,
+        extraLabel: 'UKVI Minimum',
+        extraVal: rt.reqCefr + ' (IELTS ' + rt.reqIelts.toFixed(1) + ')',
+        milestone: ok ? ('Your IELTS ' + band.toFixed(1) + ' clears the ' + rt.reqCefr + ' UKVI floor. Make sure every individual component meets ' + rt.reqIelts.toFixed(1) + '+ on an approved SELT.')
+          : ('Raise your lowest component to IELTS ' + rt.reqIelts.toFixed(1) + ' (CEFR ' + rt.reqCefr + ') before booking IELTS for UKVI.')
+      });
+    } else if (mode === 'clb') {
+      var clb = parseInt(document.getElementById('s12Range').value, 10);
+      document.getElementById('s12ValPill').textContent = 'CLB ' + clb;
+      var rows = {
+        1: ['A1','2.5','1','0–20','10–35','Below immigration thresholds. Build A1–A2 foundations first.'],
+        2: ['A1','3.0','2','15–25','30–45','Build core everyday sentences and aim for CLB 4 (A2+).'],
+        3: ['A2','3.5','3','26–35','45–60','Target CLB 4 for Canadian citizenship speaking/listening eligibility.'],
+        4: ['A2','4.0 (L4.5/R3.5)','4','36–45','60–75','Meets citizenship minimum. Push to CLB 5 (B1) for CEC TEER 2–3.'],
+        5: ['B1','5.0 (R4.0)','5','46–59','80–90','Meets CEC TEER 2–3 minimum. Target CLB 7 (B2) for Federal Skilled Worker.'],
+        6: ['B1','5.5 (R5.0)','6','60–71','95–105','One step below Express Entry FSW! Target IELTS 6.0 all bands (CLB 7).'],
+        7: ['B2','6.0 all bands','7','72–84','110–115','Meets FSW & CEC TEER 0–1 minimum! Pushing to CLB 9 unlocks +50 CRS transferability points.'],
+        8: ['B2','6.5 (L7.5)','8','85–94','120–125','Strong B2+! Raising Listening to 8.0 and R/W/S to 7.0 hits the CLB 9 CRS bonus.'],
+        9: ['C1','7.0 (L8.0)','9','95–107','130–145','CLB 9 achieved — unlocks maximum Express Entry skill-transferability points!'],
+        10: ['C2','7.5–8.5','10–12','108–120','150–160','Maximum Express Entry language points across all programs.']
+      };
+      var r = rows[clb] || rows[7];
+      renderResult({
+        cefr: r[0],
+        headline: 'CLB ' + clb + ' (CELPIP ' + r[2] + ')',
+        sub: 'Official IRCC Canadian Language Benchmark ' + clb + ' concordance.',
+        ielts: 'Gen. ' + r[1],
+        toefl: r[3],
+        det: r[4],
+        extraLabel: 'CELPIP Score',
+        extraVal: 'Level ' + r[2],
+        milestone: r[5]
+      });
+    } else if (mode === 'eu_blue_card') {
+      var country = document.getElementById('s12Country').value;
+      var idx = parseInt(document.getElementById('s12Range').value, 10) - 1;
+      var lv = CEFR_ORDER[idx];
+      document.getElementById('s12ValPill').textContent = 'CEFR ' + lv;
+      var mapC = {
+        de: { name: 'Germany', minIdx: 3, pr: 'A1 German (27 mo) or B1 (21 mo)', note: 'B2+ English works for most Berlin/Munich tech jobs; B1 German unlocks 21-month PR.' },
+        nl: { name: 'Netherlands', minIdx: 3, pr: 'Dutch A2/B1 (Inburgering)', note: 'B2–C1 English is standard in Amsterdam/Eindhoven international companies.' },
+        fr: { name: 'France', minIdx: 3, pr: 'French A2–B1 (long-term)', note: 'International hubs accept B2–C1 English; French B1 helps long-term integration.' },
+        es: { name: 'Spain', minIdx: 3, pr: 'Spanish A2 (DELE)', note: 'Madrid & Barcelona startups hire in B2–C1 English; A2 Spanish helps residency.' },
+        ie: { name: 'Ireland', minIdx: 4, pr: 'English primary (Critical Skills)', note: 'Ireland uses the Critical Skills Permit; B2+/C1 English is expected daily.' },
+        se: { name: 'Sweden', minIdx: 3, pr: 'Swedish recommended', note: 'Very high workplace English proficiency (B2–C1 expected in tech/engineering).' }
+      };
+      var ct = mapC[country] || mapC.de;
+      var ok = idx >= ct.minIdx;
+      var st = ok ? '<span class="s12-status-ok">Competitive for ' + ct.name + '</span>' : '<span class="s12-status-gap">Aim for ' + CEFR_ORDER[ct.minIdx] + '+</span>';
+      var m = CEFR_META[lv];
+      renderResult({
+        cefr: lv,
+        headline: 'EU Blue Card — ' + ct.name,
+        statusHtml: st,
+        sub: ct.note,
+        ielts: 'Band ' + m.ielts,
+        toefl: m.toefl,
+        det: m.det,
+        extraLabel: 'PR Language Rule',
+        extraVal: ct.pr,
+        milestone: ok ? ('Your ' + lv + ' English is competitive for ' + ct.name + ' roles. Focus on interview fluency and start local-language basics for PR.') : ('Build English to ' + CEFR_ORDER[ct.minIdx] + ' first so you can pass technical and hiring-manager interviews in ' + ct.name + '.')
+      });
+    }
+  }
+
+  // Bind range <-> number sync if present
+  var rangeEl = document.getElementById('s12Range');
+  var numEl = document.getElementById('s12Num');
+  if (rangeEl && numEl) {
+    rangeEl.addEventListener('input', function(){ numEl.value = rangeEl.value; compute(); });
+    numEl.addEventListener('input', function(){
+      var v = parseFloat(numEl.value);
+      var mn = parseFloat(rangeEl.min), mx = parseFloat(rangeEl.max);
+      if (!isNaN(v)) {
+        if (v < mn) v = mn;
+        if (v > mx) v = mx;
+        rangeEl.value = v;
+        compute();
+      }
+    });
+  } else if (rangeEl) {
+    rangeEl.addEventListener('input', compute);
+  }
+  var allInputs = root.querySelectorAll('select, input[type="range"]');
+  for (var i = 0; i < allInputs.length; i++) {
+    if (allInputs[i] !== rangeEl) {
+      allInputs[i].addEventListener('input', compute);
+      allInputs[i].addEventListener('change', compute);
+    }
+  }
+
+  // Click-gated Stripe checkout handler (trusted user click only; no raw Stripe href in DOM)
+  var checkoutBtn = document.querySelector('[data-checkout]');
+  if (checkoutBtn) {
+    checkoutBtn.addEventListener('click', function(ev) {
+      if (!ev.isTrusted) return;
+      ev.preventDefault();
+      var url = checkoutBtn.getAttribute('data-checkout');
+      if (!url || url.indexOf('https://buy.stripe.com/') !== 0) return;
+      var lv = 'B2';
+      try { lv = localStorage.getItem('el_cefr_pick') || 'B2'; } catch (e) {}
+      if (window.elTrack) {
+        window.elTrack('cta_click', { cta_id: 'el_cefr_' + CFG.slug, product: 'el_cefr_report', price: 4.99, placement: 'converter', level: lv });
+        window.elTrack('begin_checkout', { product: 'el_cefr_report', price: 4.99, currency: 'USD', value: 4.99, src: 's12_el_' + CFG.slug, cta_id: 'el_cefr_' + CFG.slug });
+      }
+      window.location.href = url;
+    });
+  }
+
+  compute();
+})();
+</script>
+<!-- shared-footer-start -->
+<footer class="el-foot"><div class="footer-inner"><a class="el-brand" href="/" aria-label="English Learner home"><svg class="brand-icon" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true" focusable="false"><rect class="bi-bg" width="32" height="32" rx="4"/><path class="bi-ink" d="M7 8.5c3.3-.9 6.3-.2 9 2.1 2.7-2.3 5.7-3 9-2.1v15c-3.3-.9-6.3-.2-9 2.1-2.7-2.3-5.7-3-9-2.1z M16 10.6v15 M10 12.5c1.3 0 2.3.4 3.5 1.1 M18.5 13.6c1.2-.7 2.2-1.1 3.5-1.1" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="brand-name">English Learner</span></a><section class="support-foot" data-support-cta="footer" aria-labelledby="support-foot-h"><h2 id="support-foot-h" class="sct-maker"><img class="sct-face" src="/assets/michael-128.webp" width="40" height="40" loading="lazy" alt="Michael Lip">Made by Michael, one person and a lot of coffee.</h2><p>If English Learner has helped you, you can buy me a coffee. It honestly makes my day, and I read every note that comes with one.</p><div class="support-actions"><a id="cta-support_paypal" class="btn" data-rail="paypal" href="https://paypal.me/najzzz/5USD" rel="noopener" target="_blank">Buy me a coffee · $5 <small>via PayPal</small></a><a id="cta-support_bmc" class="btn" data-rail="bmc" href="https://buymeacoffee.com/michaellip" rel="noopener" target="_blank">Card, any amount or monthly</a><a id="cta-support_github" class="btn sct-github" href="https://github.com/sponsors/theluckystrike" data-rail="github" target="_blank" rel="noopener">Sponsor on GitHub<small>monthly or one-time</small></a><a class="support-why" href="/support/">Why I ask</a></div></section><div class="footer-groups"><section><h2>Study</h2><ul><li><a href="/lessons/">Lessons</a></li><li><a href="/lessons/cefr-levels/">English levels</a></li><li><a id="cta-fye_page_footer" href="/fix-your-english/" onclick="window.elTrack &amp;&amp; window.elTrack('cta_click',{cta_id:'fye_page_footer',cta:'fye_page',src:'footer'})">Workbook for Chinese speakers</a></li></ul></section><section><h2>Practice</h2><ul><li><a href="/tools/level-assessment/">Level test</a></li><li><a href="/tools/grammar-exercises/">Grammar exercises</a></li><li><a href="/tools/irregular-verbs/">Irregular verbs</a></li><li><a href="/tools/vocabulary-quiz/">Vocabulary quiz</a></li><li><a href="/tools/idioms-dictionary/">Idioms dictionary</a></li><li><a href="/tools/preposition-practice-tool/">Preposition practice</a></li></ul></section><section><h2>Site</h2><ul><li><a href="/about/">About</a></li><li><a href="/services/">Custom tools for teachers</a></li><li><a href="/contact/">Contact</a></li><li><a href="/support/">Support the site</a></li></ul></section><section><h2>Privacy</h2><ul><li><a href="/privacy/">Privacy policy</a></li><li><a href="/terms/">Terms of use</a></li><li><button type="button" class="el-link" data-el-privacy-choices>Privacy choices</button></li></ul></section></div><p>English Learner is an independent site run by Michael Lip.</p><p>&copy; 2026 englishlearner.org. Not connected to any exam board.</p><p class="promotion">From the same developer, <a href="https://www.belikenative.com?ref=satellite" rel="noopener">BeLikeNative</a>, a writing assistant. The link promotes our own product.</p></div></footer>
+<!-- shared-footer-end -->
+<script src="/assets/js/eng-ui.js" defer></script>
+<script src="/assets/s2-offer.js?v=2" defer></script>
+</body>
+</html>
