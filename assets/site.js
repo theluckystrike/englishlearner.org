@@ -629,7 +629,35 @@
     } catch (e) { return false; }
   }
 
+  /* Sprint 10: Lightweight auto-expiring 1-line dismissible Zovo Black Friday $79 bar (UTC window only). */
+  function wireBfcmBar() {
+    var now = Date.now();
+    var startTs = Date.parse('2026-11-27T00:00:00Z');
+    var endTs = Date.parse('2026-12-02T00:00:00Z');
+    if (isNaN(now) || now < startTs || now >= endTs) { return; }
+    var dKey = 'el_bfcm_2026_dismissed';
+    try { if (window.localStorage.getItem(dKey) === '1') { return; } } catch (e) {}
+    if (!document.body || document.getElementById('el-bfcm-bar')) { return; }
+    var bar = document.createElement('div');
+    bar.id = 'el-bfcm-bar';
+    bar.setAttribute('role', 'region');
+    bar.setAttribute('aria-label', 'Zovo Black Friday offer');
+    bar.style.cssText = 'background:#111827;color:#f9fafb;font-size:13px;line-height:1.4;padding:7px 12px;display:flex;align-items:center;justify-content:center;gap:10px;text-align:center;position:relative;z-index:50;border-bottom:1px solid rgba(255,255,255,.12);';
+    bar.innerHTML = '<span><strong>Black Friday:</strong> Zovo Pro Lifetime (15 Chrome extensions, incl. BeLikeNative) — <strong>$79</strong> once (ends Dec 1). '
+      + '<a href="https://zovo.one/pricing?utm_source=englishlearner&amp;utm_medium=bfcm_bar" target="_blank" rel="noopener" style="color:#fde68a;font-weight:700;text-decoration:underline;white-space:nowrap;" onclick="window.elTrack &amp;&amp; window.elTrack(\'zovo_bfcm_click\',{site:\'englishlearner.org\',placement:\'bfcm_bar\'})">Claim $79 deal &rarr;</a></span>'
+      + '<button type="button" aria-label="Dismiss Black Friday notice" style="background:transparent;border:0;color:#d1d5db;cursor:pointer;font-size:16px;line-height:1;padding:2px 6px;margin-left:4px;">&times;</button>';
+    var closeBtn = bar.querySelector('button');
+    if (closeBtn) {
+      closeBtn.addEventListener('click', function () {
+        try { window.localStorage.setItem(dKey, '1'); } catch (e) {}
+        if (bar.parentNode) { bar.parentNode.removeChild(bar); }
+      });
+    }
+    document.body.insertBefore(bar, document.body.firstChild);
+  }
+
   function start() {
+    wireBfcmBar();
     wireChoiceLinks();
     wireToolUse();
     wireSupport();

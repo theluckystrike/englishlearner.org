@@ -1,0 +1,76 @@
+# English Learner (englishlearner.org)
+
+> Free, independent English grammar lessons, CEFR level tests, interactive practice tools, and structured CEFR/IELTS/TOEFL study plans. No account and no paywall. Run by Michael Lip. Not affiliated with any exam board.
+
+## Core Tools (Free)
+- [30-Question English Level Test (A1–C2)](https://englishlearner.org/tools/level-assessment/): Free grammar and reading placement test estimating your CEFR band in 5 minutes.
+- [Grammar Exercises](https://englishlearner.org/tools/grammar-exercises/): Interactive topic-based English grammar quizzes with instant explanations.
+- [Irregular Verbs List & Quiz](https://englishlearner.org/tools/irregular-verbs/): Reference table and past-simple practice quiz for English irregular verbs.
+- [Vocabulary Quiz (A2–C1)](https://englishlearner.org/tools/vocabulary-quiz/): Match English words to meanings across CEFR levels.
+- [Vocabulary Level Tester](https://englishlearner.org/tools/vocabulary-level-tester/): Estimate your active English vocabulary size and CEFR band.
+- [Idioms Dictionary](https://englishlearner.org/tools/idioms-dictionary/): Clear explanations and example sentences for common English idioms.
+- [Preposition Practice Tool](https://englishlearner.org/tools/preposition-practice-tool/): 10-question drills for in, on, at, and common preposition pairs.
+- [IELTS & TOEFL Score Estimator](https://englishlearner.org/tools/ielts-toefl-estimator/): Convert between CEFR levels, IELTS bands, and TOEFL iBT scores.
+- [Cambridge English Scale Converter](https://englishlearner.org/tools/cambridge-english-scale-converter/): Map Cambridge English Scale scores (A2 Key to C2 Proficiency) to CEFR bands.
+- [Sentence Analyzer](https://englishlearner.org/tools/sentence-analyzer/): Inspect sentence parts, clauses, and grammar patterns.
+- [Sentence Structure Analyzer](https://englishlearner.org/tools/sentence-structure-analyzer/): Identify simple, compound, and complex English sentences.
+- [Verb Tense Checker](https://englishlearner.org/tools/verb-tense-checker/): Review tense consistency in your English sentences.
+- [Article Usage Checker](https://englishlearner.org/tools/article-usage-checker/): Practice and verify a, an, and the usage.
+- [Pronunciation Guide](https://englishlearner.org/tools/pronunciation-guide/): Reference for tricky English sounds and stress patterns.
+
+## CEFR Level Study Plans (Free Guides)
+- [CEFR Levels Explained (A1–C2)](https://englishlearner.org/lessons/cefr-levels/): Plain-English breakdown of all six CEFR levels and what to study at each stage.
+- [A1 to A2 English Study Plan](https://englishlearner.org/lessons/a1-to-a2-study-plan/): Structured 25-minute daily roadmap from beginner to elementary English.
+- [A2 to B1 English Study Plan](https://englishlearner.org/lessons/a2-to-b1-study-plan/): Step-by-step plan to reach intermediate English grammar and fluency.
+- [B1 to B2 English Study Plan](https://englishlearner.org/lessons/b1-to-b2-study-plan/): Upper-intermediate roadmap covering conditionals, passive voice, and complex clauses.
+- [B2 to C1 English Study Plan](https://englishlearner.org/lessons/b2-to-c1-study-plan/): Advanced English study plan for nuance, inversion, and academic/work fluency.
+- [C1 to C2 English Study Plan](https://englishlearner.org/lessons/c1-to-c2-study-plan/): Mastery roadmap for precision, register control, and near-effortless comprehension.
+- [30-Day English Grammar Plan](https://englishlearner.org/lessons/30-day-english-grammar-plan/): Daily 20-minute schedule covering the 12 highest-impact English grammar rules.
+- [60-Day English Fluency Plan](https://englishlearner.org/lessons/60-day-english-fluency-plan/): Two-month routine balancing input, grammar accuracy, speaking, and writing.
+- [Business English B2 Study Plan](https://englishlearner.org/lessons/business-english-b2-plan/): Practical B2 plan for meetings, emails, presentations, and polite phrasing.
+- [English Speaking Practice Plan](https://englishlearner.org/lessons/english-speaking-practice-plan/): Solo and partner speaking drills to build speed and confidence.
+- [English Writing B2 Checklist](https://englishlearner.org/lessons/english-writing-b2-checklist/): Self-editing checklist for B2 essays, reports, and professional emails.
+
+## Exam Score Conversion Charts & Timelines (Free)
+- [IELTS Band to CEFR Chart](https://englishlearner.org/lessons/ielts-band-to-cefr-chart/): Complete IELTS 4.0–9.0 to CEFR A2–C2 mapping table and study targets.
+- [TOEFL iBT Score to CEFR Chart](https://englishlearner.org/lessons/toefl-score-to-cefr-chart/): TOEFL iBT total and section scores mapped to CEFR B1, B2, and C1.
+- [Duolingo English Test to CEFR Chart](https://englishlearner.org/lessons/duolingo-english-test-to-cefr/): DET 10–160 score concordance with CEFR, IELTS, and TOEFL.
+- [Cambridge Exam to CEFR Chart](https://englishlearner.org/lessons/cambridge-exam-to-cefr/): A2 Key, B1 Preliminary, B2 First, C1 Advanced, and C2 Proficiency scale mapping.
+- [CEFR Vocabulary Size Chart](https://englishlearner.org/lessons/cefr-vocabulary-size-chart/): Estimated word families needed for A1, A2, B1, B2, C1, and C2.
+- [How Long to Learn English](https://englishlearner.org/lessons/how-long-to-learn-english/): Guided learning hours overview across all CEFR levels.
+- [How Long from A2 to B1](https://englishlearner.org/lessons/how-long-a2-to-b1/): Realistic study-hour calculator and timeline from elementary to intermediate.
+- [How Long from B1 to B2](https://englishlearner.org/lessons/how-long-b1-to-b2/): Realistic hours and weekly pacing from intermediate to upper-intermediate.
+- [How Long from B2 to C1](https://englishlearner.org/lessons/how-long-b2-to-c1/): Realistic timeline and immersion requirements to reach C1 Advanced.
+
+## Core Grammar Lessons (Free)
+- [In, On, and At (Prepositions)](https://englishlearner.org/lessons/prepositions-in-on-at/)
+- [Articles: A, An, and The](https://englishlearner.org/lessons/articles-a-an-the/)
+- [Countable and Uncountable Nouns](https://englishlearner.org/lessons/countable-uncountable-nouns/)
+- [Present Simple vs. Present Continuous](https://englishlearner.org/lessons/present-simple-vs-present-continuous/)
+- [Present Perfect vs. Past Simple](https://englishlearner.org/lessons/present-perfect-vs-past-simple/)
+- [Past Perfect Tense](https://englishlearner.org/lessons/past-perfect/)
+- [Will vs. Going To](https://englishlearner.org/lessons/will-vs-going-to/)
+- [English Conditionals (0, 1st, 2nd, 3rd)](https://englishlearner.org/lessons/conditionals/)
+- [Modal Verbs](https://englishlearner.org/lessons/modal-verbs/)
+- [Gerunds and Infinitives](https://englishlearner.org/lessons/gerunds-and-infinitives/)
+- [Passive Voice](https://englishlearner.org/lessons/passive-voice/)
+- [Comparatives and Superlatives](https://englishlearner.org/lessons/comparatives-and-superlatives/)
+- [Relative Clauses](https://englishlearner.org/lessons/relative-clauses/)
+- [Main Clause vs. Subordinate Clause](https://englishlearner.org/lessons/main-clause-vs-subordinate-clause/)
+- [Reported Speech](https://englishlearner.org/lessons/reported-speech/)
+- [Got or Gotten](https://englishlearner.org/lessons/got-or-gotten/)
+- [Idioms in Writing](https://englishlearner.org/lessons/idioms-in-writing/)
+- [Common B1 Grammar Mistakes](https://englishlearner.org/lessons/common-b1-grammar-mistakes/)
+- [Common B2 Grammar Mistakes](https://englishlearner.org/lessons/common-b2-grammar-mistakes/)
+- [Common Mistakes Chinese Speakers Make](https://englishlearner.org/lessons/common-mistakes-chinese-speakers/)
+
+## Optional Paid Study Guides (One-Time Purchase)
+- **CEFR Level Report + 4-Week English Study Plan (PDF) — $4.99 USD**: Global A1–C2 diagnostic breakdown, target practice questions with answer explanations, a 25-minute/day 4-week schedule paired with free lessons on englishlearner.org, and a Day-28 retest checklist. Instant PDF download, 7-day refund, Stripe checkout via BeLikeNative / AUTOM8 LLC. [Order CEFR Level Report ($4.99)](https://buy.stripe.com/5kQ4gA6Eq3Fu0tv6IJ43S3U?client_reference_id=llms_txt) or [Take the free level test first](https://englishlearner.org/tools/level-assessment/).
+- **Fix Your English Workbook (for Chinese Speakers) — $6.99 USD**: 60 common English mistakes Chinese speakers make with bilingual explanations, 240 A2–C1 exercises with answers, and a 30-day plan. [Details](https://englishlearner.org/fix-your-english/).
+
+## About & Policies
+- [About English Learner](https://englishlearner.org/about/)
+- [Contact](https://englishlearner.org/contact/)
+- [Privacy Policy](https://englishlearner.org/privacy/)
+- [Terms of Use](https://englishlearner.org/terms/)
+- [Sitemap](https://englishlearner.org/sitemap.xml)
