@@ -18,6 +18,18 @@
 - [Article Usage Checker](https://englishlearner.org/tools/article-usage-checker/): Practice and verify a, an, and the usage.
 - [Pronunciation Guide](https://englishlearner.org/tools/pronunciation-guide/): Reference for tricky English sounds and stress patterns.
 
+## 60-Second CEFR & Exam Mini-Tests (Free)
+- [A2 English Test](https://englishlearner.org/tools/a2-english-test/): 5-question 60-second elementary grammar check with instant explanations and CEFR estimate.
+- [B1 English Test](https://englishlearner.org/tools/b1-english-test/): 5-question 60-second intermediate diagnostic covering present perfect, conditionals, and passive voice.
+- [B2 English Test](https://englishlearner.org/tools/b2-english-test/): 5-question 60-second upper-intermediate check on 3rd conditionals, modals, and reported speech.
+- [C1 English Test](https://englishlearner.org/tools/c1-english-test/): 5-question 60-second advanced quiz covering negative inversion, subjunctive, and formal collocations.
+- [IELTS Level Check](https://englishlearner.org/tools/ielts-level-check/): 5-question 60-second Academic IELTS band (5.0–8.0+) and CEFR estimator.
+- [TOEFL Level Check](https://englishlearner.org/tools/toefl-level-check/): 5-question 60-second TOEFL iBT score range and CEFR estimator.
+- [Business English Test](https://englishlearner.org/tools/business-english-test/): 5-question 60-second workplace English check for emails, meetings, and diplomatic phrasing.
+- [English Grammar Quiz](https://englishlearner.org/tools/english-grammar-quiz/): 5-question 60-second progressive grammar diagnostic from A2 to C1.
+- [English Vocabulary Test](https://englishlearner.org/tools/english-vocabulary-test/): 5-question 60-second A2–C1 vocabulary-in-context level check.
+- [English Prepositions Quiz](https://englishlearner.org/tools/prepositions-quiz/): 5-question 60-second quiz on in/on/at, deadlines (by vs. until), and fixed collocations.
+
 ## CEFR Level Study Plans (Free Guides)
 - [CEFR Levels Explained (A1–C2)](https://englishlearner.org/lessons/cefr-levels/): Plain-English breakdown of all six CEFR levels and what to study at each stage.
 - [A1 to A2 English Study Plan](https://englishlearner.org/lessons/a1-to-a2-study-plan/): Structured 25-minute daily roadmap from beginner to elementary English.
