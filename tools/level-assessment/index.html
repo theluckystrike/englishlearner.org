@@ -101,7 +101,7 @@ window.toolResult = function(region, score, total, slug, track) {
 <div class="el-cefr-pills" data-el-cefr-pills role="group" aria-label="Choose your CEFR level"><span class="el-cefr-pills-label">Pick level:</span><button type="button" class="el-cefr-pill" data-cefr-pick="A1" aria-pressed="false">A1</button><button type="button" class="el-cefr-pill" data-cefr-pick="A2" aria-pressed="false">A2</button><button type="button" class="el-cefr-pill" data-cefr-pick="B1" aria-pressed="true">B1</button><button type="button" class="el-cefr-pill" data-cefr-pick="B2" aria-pressed="false">B2</button><button type="button" class="el-cefr-pill" data-cefr-pick="C1" aria-pressed="false">C1</button><button type="button" class="el-cefr-pill" data-cefr-pick="C2" aria-pressed="false">C2</button></div>
 <div class="el-s16-card-dl" data-cro="s16-el-free-study-card" style="box-sizing:border-box;max-width:100%;margin:10px 0 12px;padding:10px 12px;border:1px dashed #15803d;border-radius:10px;background:#f0fdf4;">
 <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;">
-<span style="font-size:13.5px;color:#14532d;font-weight:600;">Start free: grab a 1-page offline reference for your chosen CEFR band.</span>
+<span style="font-size:13.5px;color:#14532d;font-weight:600;">Start free with a 1-page offline reference for your chosen CEFR band.</span>
 <button type="button" id="btn-s16-study-card" data-s16-card-btn="level-assessment" style="display:inline-flex;align-items:center;justify-content:center;min-height:40px;padding:6px 14px;border:1px solid #15803d;border-radius:999px;background:#fff;color:#14532d;font:inherit;font-size:13.5px;font-weight:700;cursor:pointer;max-width:100%;box-sizing:border-box;">Download Free 1-Page CEFR Study Card (.txt)</button>
 </div>
 <p id="msg-s16-study-card" style="margin:6px 0 0;font-size:13px;color:#166534;font-weight:600;" aria-live="polite" hidden></p>
@@ -158,7 +158,7 @@ window.elCefrOffer = function (res) {
       var c = CARDS[lv];
       var lines = [
         '============================================================',
-        'ENGLISHLEARNER.ORG — 1-PAGE CEFR STUDY CARD (' + lv + ')',
+        'ENGLISHLEARNER.ORG - 1-PAGE CEFR STUDY CARD (' + lv + ')',
         '============================================================',
         'Level: ' + c.title,
         'Source: https://englishlearner.org/tools/level-assessment/',
@@ -198,7 +198,7 @@ window.elCefrOffer = function (res) {
       document.body.removeChild(a);
       setTimeout(function () { URL.revokeObjectURL(url); }, 1000);
       if (dlMsg) {
-        dlMsg.textContent = '\u2713 Downloaded your 1-page ' + lv + ' CEFR Study Card (.txt) — unlock the complete 4-week PDF roadmap below.';
+        dlMsg.textContent = 'Downloaded your 1-page ' + lv + ' CEFR Study Card (.txt). Get the complete 4-week PDF roadmap below.';
         dlMsg.hidden = false;
       }
       if (window.elTrack) window.elTrack('free_study_card_download', { level: lv, page: 'level-assessment' });
