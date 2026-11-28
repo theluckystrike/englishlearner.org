@@ -100,22 +100,39 @@ window.toolResult = function(region, score, total, slug, track) {
 <p>A PDF built for <span data-cefr-lv>your level</span>: what your CEFR band means, key questions for your level and the next one with explanations, the five free lessons to study first, and a 4-week plan (25 minutes a day, 5 days a week) ending with a retest. Finish the 30 questions above to personalize it to your score — or pick your level below right now.</p>
 <div class="el-cefr-pills" data-el-cefr-pills role="group" aria-label="Choose your CEFR level"><span class="el-cefr-pills-label">Pick level:</span><button type="button" class="el-cefr-pill" data-cefr-pick="A1" aria-pressed="false">A1</button><button type="button" class="el-cefr-pill" data-cefr-pick="A2" aria-pressed="false">A2</button><button type="button" class="el-cefr-pill" data-cefr-pick="B1" aria-pressed="true">B1</button><button type="button" class="el-cefr-pill" data-cefr-pick="B2" aria-pressed="false">B2</button><button type="button" class="el-cefr-pill" data-cefr-pick="C1" aria-pressed="false">C1</button><button type="button" class="el-cefr-pill" data-cefr-pick="C2" aria-pressed="false">C2</button></div>
 <p class="el-trust-line">One-time $4.99 · Instant PDF download · 7-day refund · Secure Stripe checkout (shown as BeLikeNative / AUTOM8 LLC, our parent company).</p>
-<a class="s3-buy" href="https://buy.stripe.com/5kQ4gA6Eq3Fu0tv6IJ43S3U?client_reference_id=s9_e9_el_level_test" data-cefr-buy data-el-cefr-btn="1" id="cta-el_cefr_report" data-cro="sprint-20261126-e9-el-cefr" rel="nofollow" onclick="window.elTrack &amp;&amp; window.elTrack('cta_click',{cta_id:'el_cefr_report',product:'el_cefr_report',price:4.99,placement:'level_test'})">Get my B1 CEFR report — $4.99</a>
+<a class="s3-buy" href="#cefr-checkout" data-checkout="https://buy.stripe.com/5kQ4gA6Eq3Fu0tv6IJ43S3U?client_reference_id=s15_el_level-assessment" data-cefr-buy data-el-cefr-btn="1" id="cta-el_cefr_report" data-cro="sprint-20261126-e9-el-cefr" rel="nofollow">Get my B1 CEFR report — $4.99</a>
 <details class="el-sample-preview"><summary>Preview what's inside the 4-week plan</summary><ul><li><b>Score &amp; level breakdown:</b> what your CEFR band means in real reading, grammar and writing.</li><li><b>Target questions + answers:</b> key items for your level and the next level up, explained clearly.</li><li><b>4-week daily roadmap:</b> 25 minutes a day, 5 days a week, linked to the 5 highest-impact free lessons here.</li><li><b>Day-28 retest guide:</b> retake the level test and compare your score per band.</li></ul></details>
 </aside>
-<script>/* sprint-20261116 / sprint-20261126 E9: CEFR report offer is visible immediately and upgrades on test completion. */
+<script>/* sprint-20261116 / sprint-20261126 E9 / sprint-15 click-gate: CEFR report offer is visible immediately, click-gated (bare_stripe=0), and upgrades on test completion. */
 window.elCefrOffer = function (res) {
   var box = document.getElementById('el-cefr-offer'); if (!box || !res || !res.perLevel) return;
   var names = ['A1','A2','B1','B2','C1','C2'], lv = res.level >= 0 ? names[res.level] : 'pre-A1';
-  var ref = lv.toLowerCase() + '_' + res.perLevel.map(function (x) { return Math.max(0, Math.min(5, x.correct | 0)); }).join('');
+  var ref = 's15_el_' + lv.toLowerCase() + '_' + res.perLevel.map(function (x) { return Math.max(0, Math.min(5, x.correct | 0)); }).join('');
   Array.prototype.forEach.call(box.querySelectorAll('[data-cefr-lv]'), function (el) { el.textContent = lv === 'pre-A1' ? 'your starting point (A1)' : lv; });
   var a = box.querySelector('[data-cefr-buy]');
-  a.href = a.href.split('?')[0] + '?client_reference_id=' + encodeURIComponent(ref);
+  var base = (a.getAttribute('data-checkout') || 'https://buy.stripe.com/5kQ4gA6Eq3Fu0tv6IJ43S3U').split('?')[0];
+  a.setAttribute('data-checkout', base + '?client_reference_id=' + encodeURIComponent(ref));
   a.textContent = 'Get my ' + (lv === 'pre-A1' ? 'A1' : lv) + ' CEFR report — $4.99';
   a.setAttribute('data-cefr-locked', '1');
   try { localStorage.setItem('el_cefr_last', ref); localStorage.setItem('el_cefr_pick', lv === 'pre-A1' ? 'A1' : lv); } catch (_) {}
   box.dispatchEvent(new Event('s3:show'));
 };
+(function () {
+  var btn = document.getElementById('cta-el_cefr_report');
+  if (!btn) return;
+  btn.addEventListener('click', function (ev) {
+    if (!ev.isTrusted) return;
+    ev.preventDefault();
+    var url = btn.getAttribute('data-checkout') || '';
+    if (url.indexOf('https://buy.stripe.com/') !== 0) return;
+    var cref = (url.match(/[?&]client_reference_id=([^&#]+)/) || [])[1] || 's15_el_level-assessment';
+    if (window.elTrack) {
+      window.elTrack('cta_click', { cta_id: 'el_cefr_report', product: 'el_cefr_report', price: 4.99, placement: 'level_test' });
+      window.elTrack('begin_checkout', { product: 'el_cefr_report', price: 4.99, currency: 'USD', value: 4.99, src: cref, cta_id: 'el_cefr_report' });
+    }
+    window.location.href = url;
+  });
+})();
 </script>
 
 
@@ -493,6 +510,18 @@ window.elCefrOffer = function (res) {
 <li><a href="/tools/english-vocabulary-test/">English vocabulary test (A2–C1)</a></li>
 <li><a href="/tools/prepositions-quiz/">English prepositions quiz</a></li>
 </ul>
+</section><section class="s15-rel-cluster" aria-labelledby="s15-rel-h" style="box-sizing:border-box;max-width:100%;margin:24px 0;padding:18px;border:1px solid rgba(28,25,23,.18);border-radius:12px;background:#fffbf5;">
+  <style>.s15-rel-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:10px;margin-top:12px}.s15-rel-card{display:block;padding:11px 13px;border:1px solid rgba(28,25,23,.15);border-radius:8px;background:#fff;text-decoration:none;color:#1c1917}.s15-rel-card:hover{border-color:#1c1917}.s15-rel-card strong{display:block;font-size:.94rem;margin-bottom:3px;color:#1c1917}.s15-rel-card span{display:block;font-size:.82rem;color:#57534e;line-height:1.4}</style>
+  <h2 id="s15-rel-h" style="font-size:1.15rem;margin:0 0 4px;">Related Interactive Calculators &amp; Exam Cheat-Sheets</h2>
+  <p style="font-size:.9rem;margin:0;color:#57534e;">Convert your CEFR result into IELTS, TOEFL, Duolingo &amp; Cambridge scores with interactive filterable charts:</p>
+  <div class="s15-rel-grid">
+    <a class="s15-rel-card" href="/tools/cefr-levels-a1-to-c2-complete-chart/"><strong>CEFR Levels A1–C2 Complete Chart</strong><span>Full descriptors, guided hours &amp; exam equivalents for every band.</span></a>
+    <a class="s15-rel-card" href="/tools/ielts-vs-toefl-vs-duolingo-score-chart/"><strong>IELTS vs TOEFL vs Duolingo Chart</strong><span>Official side-by-side score conversion table with CEFR filters.</span></a>
+    <a class="s15-rel-card" href="/tools/cambridge-scale-to-ielts-toefl-chart/"><strong>Cambridge Scale to IELTS &amp; TOEFL</strong><span>Convert B2 First, C1 Advanced &amp; C2 Proficiency scores instantly.</span></a>
+    <a class="s15-rel-card" href="/tools/b2-vs-c1-english-level-comparison/"><strong>B2 vs C1 Level Comparison</strong><span>See the exact grammar, writing &amp; IELTS gap from B2 to C1.</span></a>
+    <a class="s15-rel-card" href="/tools/english-proficiency-requirements-by-country-2026/"><strong>Proficiency Requirements by Country (2026)</strong><span>Visa &amp; university minimum IELTS, TOEFL &amp; Duolingo scores worldwide.</span></a>
+    <a class="s15-rel-card" href="/tools/fastest-path-b1-to-b2-study-schedule/"><strong>Fastest Path: B1 to B2 Schedule</strong><span>Structured 200-hour study roadmap and weekly checklist.</span></a>
+  </div>
 </section><div class="ad-slot" data-ad-pos="end" hidden><span class="ad-label">Advertisements</span></div><section class="next-step"><h2>Next step</h2><div class="next-step-actions"><a class="btn btn-primary" href="/lessons/cefr-levels/">Read the CEFR study guide</a><a class="btn" href="/tools/">Choose another practice</a></div></section><noscript><p>Interactive practice needs JavaScript. <a href="/lessons/cefr-levels/">Read the written study guide</a>.</p></noscript><script>
 if(matchMedia('(min-width:1024px)').matches)document.querySelectorAll('.quiz-settings:not([hidden])').forEach(el=>el.open=true);
 </script><script>
