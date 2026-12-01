@@ -59,6 +59,18 @@
 - [CEFR Vocabulary Word Count by Level (A1–C2 Reading Chart)](https://englishlearner.org/tools/cefr-vocabulary-word-count-by-level/): How many English words do you need for A1, A2, B1, B2, C1, and C2? Interactive word-family count, text coverage %, and exam score equivalents.
 - [Fastest Path B1 to B2 English Study Schedule (12-Week Plan)](https://englishlearner.org/tools/fastest-path-b1-to-b2-study-schedule/): Week-by-week B1 to B2 English study schedule (200 guided hours): daily 45-min blocks, grammar milestones, IELTS/TOEFL targets, and 1-click checklist.
 
+## Interactive English Diagnostic & Exam Mini-Tools (Free)
+- [Business English Level Test and CEFR Check](https://englishlearner.org/tools/business-english-level-test/): Take a 5-question business English level test covering emails, meetings, and negotiation to get your CEFR band and a free study card.
+- [IELTS Reading Band Calculator (Academic and General)](https://englishlearner.org/tools/ielts-reading-band-calculator/): Convert your raw IELTS Reading score out of 40 into an exact Band 4.0 to 9.0 score, CEFR level, and next-band target.
+- [IELTS Listening Band Calculator (0 to 40 Score)](https://englishlearner.org/tools/ielts-listening-band-calculator/): Convert your raw IELTS Listening score out of 40 into an exact Band 4.0 to 9.0 score, CEFR level, and pacing tip.
+- [TOEFL Reading Score Calculator and CEFR Map](https://englishlearner.org/tools/toefl-reading-score-calculator/): Convert your TOEFL iBT Reading score from 0 to 30 into a CEFR level, 2026 TOEFL 1 to 6 band, and IELTS Reading equivalent.
+- [English Grammar Mistake Checker and CEFR Tool](https://englishlearner.org/tools/english-grammar-mistake-checker/): Paste any English sentence to catch tense, article, agreement, and preposition mistakes, see your estimated CEFR accuracy, and fix errors fast.
+- [Phrasal Verbs CEFR Level Finder (A2 to C2)](https://englishlearner.org/tools/phrasal-verbs-cefr-level-finder/): Search 36 common English phrasal verbs by CEFR level from A2 to C2, check your mastery, and download a free study card.
+- [Academic Word List Level Checker (AWL to CEFR)](https://englishlearner.org/tools/academic-word-list-level-checker/): Paste an essay paragraph to measure Coxhead Academic Word List coverage, estimate your academic CEFR vocabulary band, and spot upgrade words.
+- [CEFR C1 vs C2 Readiness Check (5-Question Quiz)](https://englishlearner.org/tools/cefr-c1-vs-c2-readiness-check/): Test your command of inversion, cleft sentences, register, and formal collocations to see if your English sits at B2+, C1, or C2.
+- [English Interview Readiness Score Calculator](https://englishlearner.org/tools/english-interview-readiness-score/): Rate 5 job interview skills in English to get your 0 to 100 readiness score, CEFR estimate, and top speaking gap to fix before your call.
+- [IELTS vs PTE Score Converter and CEFR Chart](https://englishlearner.org/tools/ielts-vs-pte-score-converter/): Convert scores both ways between IELTS 4.0 to 9.0 and PTE Academic 10 to 90 with CEFR levels, TOEFL equivalents, and visa tiers.
+
 ## CEFR Level Study Plans (Free Guides)
 - [CEFR Levels Explained (A1–C2)](https://englishlearner.org/lessons/cefr-levels/): Plain-English breakdown of all six CEFR levels and what to study at each stage.
 - [A1 to A2 English Study Plan](https://englishlearner.org/lessons/a1-to-a2-study-plan/): Structured 25-minute daily roadmap from beginner to elementary English.
