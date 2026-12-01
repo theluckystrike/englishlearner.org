@@ -97,7 +97,7 @@ window.toolResult = function(region, score, total, slug, track) {
 <style>[data-s3-post][hidden]{display:none!important}.s3-post{max-width:760px;margin:20px 0;padding:16px 18px;border:2px solid #1c1917;border-radius:12px;background:#fffbf5;color:#1c1917;line-height:1.55;box-sizing:border-box;font-size:15px}.s3-post.s3-in{animation:s3in .35s ease-out}@keyframes s3in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}.s3-post .s3-h{margin:0 0 6px;font-size:17px;font-weight:700;color:#1c1917}.s3-post>p{margin:0 0 10px;color:#1c1917}.s3-post a.s3-buy,.s3-post button.s3-buy{display:inline-flex;align-items:center;min-height:48px;padding:0 18px;border:0;border-radius:999px;background:#1c1917;color:#fff!important;font:inherit;font-weight:700;text-decoration:none!important;cursor:pointer;max-width:100%;box-sizing:border-box}.s3-post a.s3-buy:focus-visible,.s3-post button.s3-buy:focus-visible{outline:3px solid #d97706;outline-offset:3px}.s3-paybox{margin:.5rem 0;padding:.5rem .75rem;border:1px solid rgba(0,0,0,.15);border-radius:8px;font-size:13px;line-height:1.4;color:#1c1917;background:#fff}.s3-paybox p{margin:.15rem 0;font-size:13px}.s3-notready{font-size:13px;margin:.25rem 0 0;position:relative;color:#1c1917}.s3-notready input[type=email]{max-width:200px;padding:4px 6px;font-size:14px}.s3-notready button{font-size:13px;padding:4px 10px;margin-left:4px}.s3-notready small{display:block;opacity:.75}</style>
 <aside id="el-cefr-offer" class="s3-post" data-cro-offer="sprint-20261126-e9-el-cefr" data-cro="sprint-20261116-postresult" data-s3-post data-s3-site="englishlearner" data-s3-product="el_cefr_report" data-s3-price="4.99" data-s3-name="CEFR Level Report + 4-Week Plan" data-el-cefr-box="1" aria-label="CEFR Level Report offer">
 <p class="s3-h">Get your full CEFR report and a 4-week plan for <span data-cefr-lv>your level</span></p>
-<p>A PDF built for <span data-cefr-lv>your level</span>: what your CEFR band means, key questions for your level and the next one with explanations, the five free lessons to study first, and a 4-week plan (25 minutes a day, 5 days a week) ending with a retest. Finish the 30 questions above to personalize it to your score — or pick your level below right now.</p>
+<p>A PDF built for <span data-cefr-lv>your level</span>: what your CEFR band means, key questions for your level and the next one with explanations, the five free lessons to study first, and a 4-week plan (25 minutes a day, 5 days a week) ending with a retest. Finish the 30 questions above to personalize it to your score, or pick your level below right now.</p>
 <div class="el-cefr-pills" data-el-cefr-pills role="group" aria-label="Choose your CEFR level"><span class="el-cefr-pills-label">Pick level:</span><button type="button" class="el-cefr-pill" data-cefr-pick="A1" aria-pressed="false">A1</button><button type="button" class="el-cefr-pill" data-cefr-pick="A2" aria-pressed="false">A2</button><button type="button" class="el-cefr-pill" data-cefr-pick="B1" aria-pressed="true">B1</button><button type="button" class="el-cefr-pill" data-cefr-pick="B2" aria-pressed="false">B2</button><button type="button" class="el-cefr-pill" data-cefr-pick="C1" aria-pressed="false">C1</button><button type="button" class="el-cefr-pill" data-cefr-pick="C2" aria-pressed="false">C2</button></div>
 <div class="el-s16-card-dl" data-cro="s16-el-free-study-card" style="box-sizing:border-box;max-width:100%;margin:10px 0 12px;padding:10px 12px;border:1px dashed #15803d;border-radius:10px;background:#f0fdf4;">
 <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;">
@@ -107,101 +107,113 @@ window.toolResult = function(region, score, total, slug, track) {
 <p id="msg-s16-study-card" style="margin:6px 0 0;font-size:13px;color:#166534;font-weight:600;" aria-live="polite" hidden></p>
 </div>
 <p class="el-trust-line">One-time $4.99 · Instant PDF download · 7-day refund · Secure Stripe checkout (shown as BeLikeNative / AUTOM8 LLC, our parent company).</p>
-<a class="s3-buy" href="#cefr-checkout" data-checkout="https://buy.stripe.com/5kQ4gA6Eq3Fu0tv6IJ43S3U?client_reference_id=s16_el_top3" data-cefr-buy data-el-cefr-btn="1" id="cta-el_cefr_report" data-cro="sprint-20261126-e9-el-cefr" rel="nofollow">Get my B1 CEFR report — $4.99</a>
-<details class="el-sample-preview"><summary>Preview what's inside the 4-week plan</summary><ul><li><b>Score &amp; level breakdown:</b> what your CEFR band means in real reading, grammar and writing.</li><li><b>Target questions + answers:</b> key items for your level and the next level up, explained clearly.</li><li><b>4-week daily roadmap:</b> 25 minutes a day, 5 days a week, linked to the 5 highest-impact free lessons here.</li><li><b>Day-28 retest guide:</b> retake the level test and compare your score per band.</li></ul></details>
+<a class="s3-buy" href="#cefr-report" data-checkout="https://buy.stripe.com/5kQ4gA6Eq3Fu0tv6IJ43S3U?client_reference_id=s20_el_level_complete" data-cefr-buy data-el-cefr-btn="1" data-cefr-cta-tpl="Get my {LV} CEFR report ($4.99)" id="cta-el_cefr_report" data-cro="sprint-20261126-e9-el-cefr" rel="nofollow">Get my B1 CEFR report ($4.99)</a>
+<details class="el-sample-preview"><summary>Preview what's inside the 4-week plan</summary><ul><li>Score and level breakdown showing what your CEFR band means in real reading, grammar and writing.</li><li>Target questions and answers for your level and the next level up, explained clearly.</li><li>4-week daily roadmap (25 minutes a day, 5 days a week) linked to the 5 highest-impact free lessons here.</li><li>Day-28 retest guide to retake the level test and compare your score per band.</li></ul></details>
 </aside>
-<script>/* sprint-20261116 / sprint-20261126 E9 / sprint-16 click-gate + 1-click free CEFR Study Card (.txt) Blob download */
+<script>/* sprint-20261116 / sprint-20261126 E9 / sprint-16 / sprint-20 S20-3 click-gate + 1-click free CEFR Study Card (.txt) Blob download */
+window.elOpenCefrCheckout = function (ev, url, placement) {
+  if (!ev || ev.isTrusted !== true) return;
+  ev.preventDefault();
+  if (!url || url.indexOf('https://buy.stripe.com/') !== 0) return;
+  var cref = (url.match(/[?&]client_reference_id=([^&#]+)/) || [])[1] || 's20_el_level_complete';
+  var pl = placement || 'level_test';
+  if (window.elTrack) {
+    window.elTrack('cta_click', { cta_id: 'el_cefr_report', product: 'el_cefr_report', price: 4.99, placement: pl, src: cref });
+    window.elTrack('begin_checkout', { product: 'el_cefr_report', price: 4.99, currency: 'USD', value: 4.99, src: cref, cta_id: 'el_cefr_report', placement: pl });
+  } else if (typeof window.gtag === 'function') {
+    window.gtag('event', 'begin_checkout', { product: 'el_cefr_report', price: 4.99, currency: 'USD', value: 4.99, src: cref, cta_id: 'el_cefr_report', placement: pl });
+  }
+  window.location.href = url;
+};
 window.elCefrOffer = function (res) {
   var box = document.getElementById('el-cefr-offer'); if (!box || !res || !res.perLevel) return;
   var names = ['A1','A2','B1','B2','C1','C2'], lv = res.level >= 0 ? names[res.level] : 'pre-A1';
-  var ref = 's16_el_top3';
+  var planLv = lv === 'pre-A1' ? 'A1' : lv;
+  var ref = 's20_el_level_complete';
   Array.prototype.forEach.call(box.querySelectorAll('[data-cefr-lv]'), function (el) { el.textContent = lv === 'pre-A1' ? 'your starting point (A1)' : lv; });
+  Array.prototype.forEach.call(box.querySelectorAll('[data-cefr-pick]'), function (el) {
+    el.setAttribute('aria-pressed', el.getAttribute('data-cefr-pick') === planLv ? 'true' : 'false');
+  });
   var a = box.querySelector('[data-cefr-buy]');
   var base = (a.getAttribute('data-checkout') || 'https://buy.stripe.com/5kQ4gA6Eq3Fu0tv6IJ43S3U').split('?')[0];
   a.setAttribute('data-checkout', base + '?client_reference_id=' + encodeURIComponent(ref));
-  a.textContent = 'Get my ' + (lv === 'pre-A1' ? 'A1' : lv) + ' CEFR report — $4.99';
+  a.textContent = 'Get my ' + planLv + ' CEFR report ($4.99)';
   a.setAttribute('data-cefr-locked', '1');
-  try { localStorage.setItem('el_cefr_last', ref); localStorage.setItem('el_cefr_pick', lv === 'pre-A1' ? 'A1' : lv); } catch (_) {}
+  try { localStorage.setItem('el_cefr_last', ref); localStorage.setItem('el_cefr_pick', planLv); } catch (_) {}
   box.dispatchEvent(new Event('s3:show'));
 };
 (function () {
   var btn = document.getElementById('cta-el_cefr_report');
   if (btn) {
     btn.addEventListener('click', function (ev) {
-      if (!ev.isTrusted) return;
-      ev.preventDefault();
-      var url = btn.getAttribute('data-checkout') || '';
-      if (url.indexOf('https://buy.stripe.com/') !== 0) return;
-      var cref = (url.match(/[?&]client_reference_id=([^&#]+)/) || [])[1] || 's16_el_top3';
-      if (window.elTrack) {
-        window.elTrack('cta_click', { cta_id: 'el_cefr_report', product: 'el_cefr_report', price: 4.99, placement: 'level_test' });
-        window.elTrack('begin_checkout', { product: 'el_cefr_report', price: 4.99, currency: 'USD', value: 4.99, src: cref, cta_id: 'el_cefr_report' });
-      }
-      window.location.href = url;
+      window.elOpenCefrCheckout(ev, btn.getAttribute('data-checkout') || '', 'level_test');
     });
   }
+  var CARDS = {
+    A1: { title: 'A1 Beginner (IELTS ~3.0 | ~500 words)', focus: ['Be + Present Simple (I am / she goes / do you...)', 'Articles a/an/the by sound (an apple, an hour)', 'Prepositions of time & place: at 7pm, on Monday, in May', 'Basic past simple of common irregular verbs (went, saw, had)', 'Countable vs uncountable basics (some water, two apples)'] },
+    A2: { title: 'A2 Elementary (IELTS ~4.0 | ~1,000 words)', focus: ['Past Simple vs Past Continuous (was watching when...)', 'Future with going to vs will for plans & predictions', 'Comparatives & superlatives (bigger, the most useful)', 'Present Perfect for life experience (Have you ever...?)', 'Prepositions of transport & place (on the train, in a car)'] },
+    B1: { title: 'B1 Intermediate (IELTS 4.5-5.0 | ~2,000 words)', focus: ['Present Perfect vs Past Simple (since 2020 vs yesterday)', 'First & Second Conditionals (If it rains... / If I were you...)', 'Passive voice in present & past (was built, is reviewed)', 'Relative clauses (who, which, that, where)', 'Modal verbs of advice & obligation (should, must, have to)'] },
+    B2: { title: 'B2 Upper-Intermediate (IELTS 5.5-6.5 | ~4,000 words)', focus: ['Past Perfect & narrative tenses (had finished before...)', 'Third & Mixed Conditionals (had left -> would have caught)', 'Wish / If only for present & past regrets (wish I could)', 'Passive future & modals (will be reviewed, must have been)', 'Contrast linkers (although, despite, whereas, however)'] },
+    C1: { title: 'C1 Advanced (IELTS 7.0-8.0 | ~8,000 words)', focus: ['Negative inversion (Not until..., No sooner... than...)', 'Inverted conditionals (Had it not been for your help...)', 'Subjunctive & high-register structures (It is high time you made...)', 'Non-defining relative clauses & participle clauses', 'Academic hedging & precise collocations (suggests, mitigate)'] },
+    C2: { title: 'C2 Proficiency (IELTS 8.5-9.0 | 16,000+ words)', focus: ['Fronted negative adverbs (Little did she know..., Hardly had...)', 'Cleft sentences for rhetorical emphasis (What matters is...)', 'Subtle modal nuance & register control across genres', 'Idiomatic precision & concise nominalization', 'Synthesizing complex arguments with zero filler'] }
+  };
+  window.elDownloadStudyCard = function (lv, msgEl, placement) {
+    if (!CARDS[lv]) lv = 'B1';
+    var c = CARDS[lv];
+    var lines = [
+      '============================================================',
+      'ENGLISHLEARNER.ORG - 1-PAGE CEFR STUDY CARD (' + lv + ')',
+      '============================================================',
+      'Level: ' + c.title,
+      'Source: https://englishlearner.org/tools/level-assessment/',
+      '',
+      '1. TOP 5 GRAMMAR PRIORITIES FOR ' + lv,
+      '------------------------------------------------------------'
+    ];
+    for (var i = 0; i < c.focus.length; i++) lines.push('  ' + (i + 1) + '. ' + c.focus[i]);
+    lines.push(
+      '',
+      '2. 25-MINUTE DAILY STUDY ROUTINE (5 DAYS/WEEK)',
+      '------------------------------------------------------------',
+      '  Mon: Read 1 target grammar rule + write 5 original sentences (25m)',
+      '  Tue: Complete 10-question grammar quiz & review every mistake (25m)',
+      '  Wed: Read 1 short article at ' + lv + ' level; note 8 collocations (25m)',
+      '  Thu: Drill prepositions (in/on/at) & irregular verb forms (25m)',
+      '  Fri: Timed mini-review + retake 10 practice questions (25m)',
+      '',
+      '3. FREE NEXT LESSONS ON ENGLISHLEARNER.ORG',
+      '------------------------------------------------------------',
+      '  - Level Test: https://englishlearner.org/tools/level-assessment/',
+      '  - Prepositions: https://englishlearner.org/lessons/prepositions-in-on-at/',
+      '  - Grammar Exercises: https://englishlearner.org/tools/grammar-exercises/',
+      '  - Full CEFR Chart: https://englishlearner.org/tools/cefr-levels-a1-to-c2-complete-chart/',
+      '',
+      'Want the full personalized ' + lv + ' PDF report + 30-day roadmap?',
+      'See https://englishlearner.org/tools/level-assessment/#el-cefr-offer',
+      '============================================================'
+    );
+    var blob = new Blob([lines.join('\n')], { type: 'text/plain;charset=utf-8' });
+    var url = URL.createObjectURL(blob);
+    var a = document.createElement('a');
+    a.href = url;
+    a.download = 'englishlearner-cefr-' + lv.toLowerCase() + '-study-card.txt';
+    document.body.appendChild(a);
+    a.click();
+    document.body.removeChild(a);
+    setTimeout(function () { URL.revokeObjectURL(url); }, 1000);
+    if (msgEl) {
+      msgEl.textContent = 'Downloaded your 1-page ' + lv + ' CEFR Study Card (.txt). Get the full 30-day PDF plan for $4.99 anytime.';
+      msgEl.hidden = false;
+    }
+    if (window.elTrack) window.elTrack('free_study_card_download', { level: lv, page: 'level-assessment', placement: placement || 'offer_box' });
+  };
   var dlBtn = document.getElementById('btn-s16-study-card');
   var dlMsg = document.getElementById('msg-s16-study-card');
   if (dlBtn) {
-    var CARDS = {
-      A1: { title: 'A1 Beginner (IELTS ~3.0 | ~500 words)', focus: ['Be + Present Simple (I am / she goes / do you...)', 'Articles a/an/the by sound (an apple, an hour)', 'Prepositions of time & place: at 7pm, on Monday, in May', 'Basic past simple of common irregular verbs (went, saw, had)', 'Countable vs uncountable basics (some water, two apples)'] },
-      A2: { title: 'A2 Elementary (IELTS ~4.0 | ~1,000 words)', focus: ['Past Simple vs Past Continuous (was watching when...)', 'Future with going to vs will for plans & predictions', 'Comparatives & superlatives (bigger, the most useful)', 'Present Perfect for life experience (Have you ever...?)', 'Prepositions of transport & place (on the train, in a car)'] },
-      B1: { title: 'B1 Intermediate (IELTS 4.5-5.0 | ~2,000 words)', focus: ['Present Perfect vs Past Simple (since 2020 vs yesterday)', 'First & Second Conditionals (If it rains... / If I were you...)', 'Passive voice in present & past (was built, is reviewed)', 'Relative clauses (who, which, that, where)', 'Modal verbs of advice & obligation (should, must, have to)'] },
-      B2: { title: 'B2 Upper-Intermediate (IELTS 5.5-6.5 | ~4,000 words)', focus: ['Past Perfect & narrative tenses (had finished before...)', 'Third & Mixed Conditionals (had left -> would have caught)', 'Wish / If only for present & past regrets (wish I could)', 'Passive future & modals (will be reviewed, must have been)', 'Contrast linkers (although, despite, whereas, however)'] },
-      C1: { title: 'C1 Advanced (IELTS 7.0-8.0 | ~8,000 words)', focus: ['Negative inversion (Not until..., No sooner... than...)', 'Inverted conditionals (Had it not been for your help...)', 'Subjunctive & high-register structures (It is high time you made...)', 'Non-defining relative clauses & participle clauses', 'Academic hedging & precise collocations (suggests, mitigate)'] },
-      C2: { title: 'C2 Proficiency (IELTS 8.5-9.0 | 16,000+ words)', focus: ['Fronted negative adverbs (Little did she know..., Hardly had...)', 'Cleft sentences for rhetorical emphasis (What matters is...)', 'Subtle modal nuance & register control across genres', 'Idiomatic precision & concise nominalization', 'Synthesizing complex arguments with zero filler'] }
-    };
     dlBtn.addEventListener('click', function () {
       var active = document.querySelector('#el-cefr-offer [data-cefr-pick][aria-pressed="true"]');
       var lv = active ? active.getAttribute('data-cefr-pick') : 'B1';
-      if (!CARDS[lv]) lv = 'B1';
-      var c = CARDS[lv];
-      var lines = [
-        '============================================================',
-        'ENGLISHLEARNER.ORG - 1-PAGE CEFR STUDY CARD (' + lv + ')',
-        '============================================================',
-        'Level: ' + c.title,
-        'Source: https://englishlearner.org/tools/level-assessment/',
-        '',
-        '1. TOP 5 GRAMMAR PRIORITIES FOR ' + lv,
-        '------------------------------------------------------------'
-      ];
-      for (var i = 0; i < c.focus.length; i++) lines.push('  ' + (i + 1) + '. ' + c.focus[i]);
-      lines.push(
-        '',
-        '2. 25-MINUTE DAILY STUDY ROUTINE (5 DAYS/WEEK)',
-        '------------------------------------------------------------',
-        '  Mon: Read 1 target grammar rule + write 5 original sentences (25m)',
-        '  Tue: Complete 10-question grammar quiz & review every mistake (25m)',
-        '  Wed: Read 1 short article at ' + lv + ' level; note 8 collocations (25m)',
-        '  Thu: Drill prepositions (in/on/at) & irregular verb forms (25m)',
-        '  Fri: Timed mini-review + retake 10 practice questions (25m)',
-        '',
-        '3. FREE NEXT LESSONS ON ENGLISHLEARNER.ORG',
-        '------------------------------------------------------------',
-        '  - Level Test: https://englishlearner.org/tools/level-assessment/',
-        '  - Prepositions: https://englishlearner.org/lessons/prepositions-in-on-at/',
-        '  - Grammar Exercises: https://englishlearner.org/tools/grammar-exercises/',
-        '  - Full CEFR Chart: https://englishlearner.org/tools/cefr-levels-a1-to-c2-complete-chart/',
-        '',
-        'Want the full personalized ' + lv + ' PDF report + 4-week daily roadmap?',
-        'See https://englishlearner.org/tools/level-assessment/#el-cefr-offer',
-        '============================================================'
-      );
-      var blob = new Blob([lines.join('\n')], { type: 'text/plain;charset=utf-8' });
-      var url = URL.createObjectURL(blob);
-      var a = document.createElement('a');
-      a.href = url;
-      a.download = 'englishlearner-cefr-' + lv.toLowerCase() + '-study-card.txt';
-      document.body.appendChild(a);
-      a.click();
-      document.body.removeChild(a);
-      setTimeout(function () { URL.revokeObjectURL(url); }, 1000);
-      if (dlMsg) {
-        dlMsg.textContent = 'Downloaded your 1-page ' + lv + ' CEFR Study Card (.txt). Get the complete 4-week PDF roadmap below.';
-        dlMsg.hidden = false;
-      }
-      if (window.elTrack) window.elTrack('free_study_card_download', { level: lv, page: 'level-assessment' });
+      window.elDownloadStudyCard(lv, dlMsg, 'offer_box');
     });
   }
 })();
@@ -217,7 +229,7 @@ window.elCefrOffer = function (res) {
 <p>The test has five questions for each of the six CEFR levels. The questions start at A1 and get harder. You pass a level when you answer at least three of its five questions correctly.</p>
 <p>Your result is the highest level you pass without failing a lower level first. The result page shows your score for every level, so you can see where the questions became too hard.</p>
 <h2>What this test cannot tell you</h2>
-<p>This is a short practice test. It checks grammar and reading only. It does not check speaking, listening or writing, and five questions per level is a small sample. Treat the result as a rough guide and not as an official level. For a certificate you need an exam from a recognised exam board.</p>
+<p>The quiz is a short practice test. It checks grammar and reading only. It does not check speaking, listening or writing, and five questions per level is a small sample. Treat the result as a rough guide and not as an official level. For a certificate you need an exam from a recognised exam board.</p>
 <p>To learn what each level means, read the <a href="/lessons/cefr-levels/">guide to CEFR levels</a>. To work on weak points, go to the <a href="/lessons/">grammar lessons</a>.</p>
 </div>
 <script>
@@ -389,8 +401,22 @@ window.elCefrOffer = function (res) {
             saveHistory(levelLabel, pct);
 
             resultPanel.style.display = 'block';
-            resultPanel.innerHTML = `<div class="level-content"><h2 tabindex="-1">Your rough CEFR level</h2><span class="badge">Rough guide</span><p class="result-value-long">${levelLabel}</p><p>Grammar and reading only. This isn’t an official result.</p><p>${study}</p><p>${res.correct} out of ${res.total} correct.</p>${fyeCard(res.level)}<p>${passedAny ? 'A typical description of this level follows. This test did not measure all these skills. '+desc : desc}</p><table><caption>Your score at each level</caption><thead><tr><th scope="col">Level</th><th scope="col">Correct</th><th scope="col">Threshold met</th></tr></thead><tbody>${levelNames.map((l,i)=>`<tr><th scope="row">${l}</th><td>${res.perLevel[i].correct} out of ${res.perLevel[i].total}</td><td>${res.perLevel[i].correct>=PASS_MARK?'Yes':'No'}</td></tr>`).join('')}</tbody></table><p>Three correct answers meet a level’s threshold. The result stops at the first lower level you miss.</p><button type="button" id="retakeTest">Retake test</button></div>`;
+            const handoffLevel = passedAny ? getLevelLabel(res.level) : 'A1';
+            const handoffCard = `<div class="s20-result-handoff" id="s20ResultHandoff" data-cro="s20-el-level-complete-handoff" style="box-sizing:border-box;max-width:100%;margin:14px 0 18px;padding:16px;border:2px solid #1c1917;border-radius:12px;background:#fffbf5;color:#1c1917;"><p style="margin:0 0 12px;font-size:16px;line-height:1.5;font-weight:600;color:#1c1917;">Your score places you at ${handoffLevel}. Grab the free 1-page study card or get your full 30-day ${handoffLevel} PDF study plan for $4.99</p><div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;"><button type="button" id="btn-s20-result-card" style="display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:8px 16px;border:1.5px solid #15803d;border-radius:999px;background:#f0fdf4;color:#14532d;font:inherit;font-size:14px;font-weight:700;cursor:pointer;max-width:100%;box-sizing:border-box;">Download free ${handoffLevel} study card (.txt)</button><a id="cta-s20-result-cefr" href="#cefr-report" data-checkout="https://buy.stripe.com/5kQ4gA6Eq3Fu0tv6IJ43S3U?client_reference_id=s20_el_level_complete" rel="nofollow" style="display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:8px 18px;border:0;border-radius:999px;background:#1c1917;color:#fff;font:inherit;font-size:14px;font-weight:700;text-decoration:none;cursor:pointer;max-width:100%;box-sizing:border-box;">Get my ${handoffLevel} 30-day PDF plan ($4.99)</a></div><p id="msg-s20-result-card" style="margin:8px 0 0;font-size:13px;color:#166534;font-weight:600;" aria-live="polite" hidden></p><p style="margin:10px 0 0;font-size:12.5px;color:#57534e;line-height:1.45;">One-time $4.99 · Instant PDF download · 7-day refund · Secure Stripe checkout shown as BeLikeNative / AUTOM8 LLC.</p></div>`;
+            resultPanel.innerHTML = `<div class="level-content"><h2 tabindex="-1">Your rough CEFR level</h2><span class="badge">Rough guide</span><p class="result-value-long">${levelLabel}</p><p>Grammar and reading only. This isn’t an official result.</p><p>${study}</p><p>${res.correct} out of ${res.total} correct.</p>${handoffCard}${fyeCard(res.level)}<p>${passedAny ? 'A typical description of this level follows. This test did not measure all these skills. '+desc : desc}</p><table><caption>Your score at each level</caption><thead><tr><th scope="col">Level</th><th scope="col">Correct</th><th scope="col">Threshold met</th></tr></thead><tbody>${levelNames.map((l,i)=>`<tr><th scope="row">${l}</th><td>${res.perLevel[i].correct} out of ${res.perLevel[i].total}</td><td>${res.perLevel[i].correct>=PASS_MARK?'Yes':'No'}</td></tr>`).join('')}</tbody></table><p>Three correct answers meet a level’s threshold. The result stops at the first lower level you miss.</p><button type="button" id="retakeTest">Retake test</button></div>`;
             document.getElementById('retakeTest').onclick=resetQuiz;
+            const resCardBtn = document.getElementById('btn-s20-result-card');
+            if (resCardBtn && window.elDownloadStudyCard) {
+                resCardBtn.addEventListener('click', function () {
+                    window.elDownloadStudyCard(handoffLevel, document.getElementById('msg-s20-result-card'), 'result_card');
+                });
+            }
+            const resCefrBtn = document.getElementById('cta-s20-result-cefr');
+            if (resCefrBtn && window.elOpenCefrCheckout) {
+                resCefrBtn.addEventListener('click', function (ev) {
+                    window.elOpenCefrCheckout(ev, resCefrBtn.getAttribute('data-checkout') || '', 'result_card');
+                });
+            }
             if (window.elFyeOffer) window.elFyeOffer.wire(resultPanel, res.level); if (window.elCefrOffer) window.elCefrOffer(res);
             toolResult(resultPanel,res.correct,res.total,'level-assessment',false);
             // hide question area
@@ -555,7 +581,7 @@ window.elCefrOffer = function (res) {
 <details><summary>Show the answers</summary><ol>
 <li>is. Use is with he, she and it.</li>
 <li>went. Last summer is a finished time, so the past simple is correct. Have gone does not go with a finished past time.</li>
-<li>will cancel. This is a first conditional about a real future possibility. Use the present after if and will in the result.</li>
+<li>will cancel. It is a first conditional about a real future possibility. Use the present after if and will in the result.</li>
 <li>had been finished. The work was complete before another past event, and someone else did it. This needs the past perfect passive.</li>
 <li>did we realise. When a negative phrase such as not until starts the sentence, the auxiliary comes before the subject.</li>
 </ol></details>
