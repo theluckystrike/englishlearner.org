@@ -71,6 +71,18 @@
 - [English Interview Readiness Score Calculator](https://englishlearner.org/tools/english-interview-readiness-score/): Rate 5 job interview skills in English to get your 0 to 100 readiness score, CEFR estimate, and top speaking gap to fix before your call.
 - [IELTS vs PTE Score Converter and CEFR Chart](https://englishlearner.org/tools/ielts-vs-pte-score-converter/): Convert scores both ways between IELTS 4.0 to 9.0 and PTE Academic 10 to 90 with CEFR levels, TOEFL equivalents, and visa tiers.
 
+## CEFR and Exam Interactive Calculators (Free)
+- [IELTS Speaking Band Estimator (4-Criteria Calculator)](https://englishlearner.org/tools/ielts-speaking-band-estimator/): Score all 4 IELTS Speaking criteria from 4.0 to 9.0 to calculate your official rounded band, CEFR level, and weakest skill.
+- [TOEFL Listening Score Calculator and CEFR Map](https://englishlearner.org/tools/toefl-listening-score-calculator/): Convert your TOEFL iBT Listening score from 0 to 30 into a CEFR level, 2026 1-to-6 band, and IELTS Listening equivalent.
+- [TOEFL Writing Score Estimator (0 to 30 Calculator)](https://englishlearner.org/tools/toefl-writing-score-estimator/): Estimate your TOEFL iBT Writing score out of 30 from your Integrated and Academic Discussion rubric scores, with CEFR and IELTS equivalents.
+- [PTE Score to IELTS Converter (Official Concordance)](https://englishlearner.org/tools/pte-score-to-ielts-converter/): Convert your PTE Academic score from 10 to 90 into an exact IELTS band, CEFR level, TOEFL iBT range, and visa English tier.
+- [Cambridge C2 Proficiency Score Calculator (CPE Scale)](https://englishlearner.org/tools/cambridge-c2-proficiency-score/): Convert your Cambridge C2 Proficiency (CPE) score from 160 to 230 into Grade A, B, or C, CEFR level, and IELTS equivalent.
+- [CEFR A2 vs B1 Readiness Check (5-Question Quiz)](https://englishlearner.org/tools/cefr-a2-vs-b1-readiness-check/): Take a 5-question grammar and phrasing quiz to check if your English is still A2 Elementary or ready for CEFR B1 Intermediate.
+- [CEFR B1 vs B2 Readiness Check (5-Question Quiz)](https://englishlearner.org/tools/cefr-b1-vs-b2-readiness-check/): Test your control of third conditionals, passive voice, reported speech, and connectors to see if your English is B1 or ready for CEFR B2.
+- [English Email Formality Checker and CEFR Register Tool](https://englishlearner.org/tools/english-email-formality-checker/): Paste any English work email to score formality from 0 to 100, detect casual slang or blunt phrasing, and see your CEFR register level.
+- [Irregular Verbs Level Quiz (A2 to C1 CEFR Check)](https://englishlearner.org/tools/irregular-verbs-level-quiz/): Test your past simple and past participle accuracy on 5 tricky English irregular verbs from A2 to C1 and get your CEFR level.
+- [English Collocations Level Check (B1 to C2 Quiz)](https://englishlearner.org/tools/english-collocations-level-check/): Test 5 natural English word pairings from B1 to C2 to check your collocation instincts, IELTS Lexical Resource band, and CEFR level.
+
 ## CEFR Level Study Plans (Free Guides)
 - [CEFR Levels Explained (A1–C2)](https://englishlearner.org/lessons/cefr-levels/): Plain-English breakdown of all six CEFR levels and what to study at each stage.
 - [A1 to A2 English Study Plan](https://englishlearner.org/lessons/a1-to-a2-study-plan/): Structured 25-minute daily roadmap from beginner to elementary English.
