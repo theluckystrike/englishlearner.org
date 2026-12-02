@@ -434,7 +434,7 @@
         box.setAttribute('data-s2-price', '6.99');
         box.setAttribute('data-s2-name', 'Fix Your English workbook');
         box.innerHTML = '<p class="fye-kicker">Workbook for Chinese speakers <span class="fye-zhk" lang="zh-Hans">中文母语者英语纠错练习册</span></p>'
-          + '<p><b>Fix Your English</b>：60 个中文母语者常犯的英语错误 + 中文解析 + 240 道 A2–C1 练习题与答案 + 30 天学习计划（PDF + 手机阅读版）。</p>'
+          + '<p>Fix Your English：60 个中文母语者常犯的英语错误 + 中文解析 + 240 道 A2–C1 练习题与答案 + 30 天学习计划（PDF + 手机阅读版）。</p>'
           + '<p class="el-trust-line">One-time $6.99 · Instant PDF download · 7-day refund · Secure Stripe checkout (shown as BeLikeNative / AUTOM8 LLC, our parent company).</p>'
           + '<div class="fye-actions"><a id="cta-fye_' + src + '" data-checkout="fix-your-english" class="btn btn-primary" href="https://shop.englishlearner.org/buy/fix-your-english?src=' + encodeURIComponent(src) + '" onclick="window.elTrack &amp;&amp; window.elTrack(\'cta_click\',{cta_id:\'fye_' + src + '\',cta:\'fye\',src:\'' + src + '\',placement:\'top\'})">Get the workbook · US$6.99</a>'
           + '<a class="fye-more" href="/fix-your-english/" onclick="window.elTrack &amp;&amp; window.elTrack(\'cta_click\',{cta_id:\'fye_page_' + src + '\',cta:\'fye_page\',src:\'' + src + '\'})">See what is inside</a></div>';
@@ -457,7 +457,7 @@
         var cta = host ? host.querySelector('[data-el-cefr-btn]') : null;
         if (cta && !cta.getAttribute('data-cefr-locked')) {
           var tpl = cta.getAttribute('data-cefr-cta-tpl');
-          cta.textContent = tpl ? tpl.replace('{LV}', lv) : ('Get my ' + lv + ' CEFR report — $4.99');
+          cta.textContent = tpl ? tpl.replace('{LV}', lv) : ('Get my ' + lv + ' CEFR report ($4.99)');
         }
       }
     }
@@ -480,10 +480,10 @@
       var resBox = mc.querySelector('[data-mc-result]');
       var resTxt = mc.querySelector('[data-mc-result-text]');
       var notes = {
-        A2: 'Elementary — build core tenses & everyday patterns.',
-        B1: 'Intermediate — fix tense, article & preposition gaps.',
-        B2: 'Upper-intermediate — sharpen conditionals & clauses.',
-        C1: 'Advanced — polish nuance, inversion & formal style.'
+        A2: 'Elementary, build core tenses & everyday patterns.',
+        B1: 'Intermediate, fix tense, article & preposition gaps.',
+        B2: 'Upper-intermediate, sharpen conditionals & clauses.',
+        C1: 'Advanced, polish nuance, inversion & formal style.'
       };
       mc.addEventListener('click', function (ev) {
         var rst = ev.target && ev.target.closest ? ev.target.closest('[data-mc-reset]') : null;
@@ -511,7 +511,7 @@
         try { window.localStorage.setItem('el_cefr_pick', rec); } catch (e) {}
         applyPick(rec);
         if (badge) { badge.textContent = 'Estimated: ' + rec; badge.classList.add('is-done'); }
-        if (resTxt) { resTxt.innerHTML = '<b>Recommended: ' + rec + '</b> (' + score + '/3) — ' + notes[rec]; }
+        if (resTxt) { resTxt.innerHTML = '<b>Recommended: ' + rec + '</b> (' + score + '/3). ' + notes[rec]; }
         if (resBox) { resBox.hidden = false; }
         if (window.elTrack) { window.elTrack('mini_level_check_complete', { level: rec, score: score }); }
       });
@@ -554,6 +554,20 @@
     var buyGone = false;
     window.addEventListener('pageshow', function () { buyGone = false; });
     document.addEventListener('click', function (e) {
+      var gated = e.target && e.target.closest ? e.target.closest('a[data-el-gated-checkout="1"][data-checkout^="https://buy.stripe.com/"]') : null;
+      if (gated) {
+        if (e.isTrusted !== true) { return; }
+        e.preventDefault();
+        var checkoutUrl = gated.getAttribute('data-checkout') || '';
+        if (checkoutUrl.indexOf('https://buy.stripe.com/') !== 0) { return; }
+        var gcref = (checkoutUrl.match(/[?&]client_reference_id=([^&#]+)/) || [])[1] || '';
+        var gcta = (gated.id || '').replace(/^cta-/, '') || 'el_cefr_report';
+        var gplace = gated.getAttribute('data-el-placement') || 'strip';
+        window.elTrack('cta_click', { cta_id: gcta, product: 'el_cefr_report', price: 4.99, placement: gplace });
+        window.elTrack('begin_checkout', { product: 'el_cefr_report', price: 4.99, currency: 'USD', value: 4.99, items: [CEFR_ITEM], src: gcref, cta_id: gcta });
+        window.location.href = checkoutUrl;
+        return;
+      }
       var cefr = e.target && e.target.closest ? e.target.closest('a[href^="https://buy.stripe.com/5kQ4gA6Eq3Fu0tv6IJ43S3U"]') : null;
       if (cefr) {
         var cref = (cefr.href.match(/[?&]client_reference_id=([^&#]+)/) || [])[1] || '';
@@ -643,7 +657,7 @@
     bar.setAttribute('role', 'region');
     bar.setAttribute('aria-label', 'Zovo Black Friday offer');
     bar.style.cssText = 'background:#111827;color:#f9fafb;font-size:13px;line-height:1.4;padding:7px 12px;display:flex;align-items:center;justify-content:center;gap:10px;text-align:center;position:relative;z-index:50;border-bottom:1px solid rgba(255,255,255,.12);';
-    bar.innerHTML = '<span><strong>Black Friday:</strong> Zovo Pro Lifetime (15 Chrome extensions, incl. BeLikeNative) — <strong>$79</strong> once (ends Dec 1). '
+    bar.innerHTML = '<span>Black Friday, Zovo Pro Lifetime (15 Chrome extensions, incl. BeLikeNative), $79 once (ends Dec 1). '
       + '<a href="https://zovo.one/pricing?utm_source=englishlearner&amp;utm_medium=bfcm_bar" target="_blank" rel="noopener" style="color:#fde68a;font-weight:700;text-decoration:underline;white-space:nowrap;" onclick="window.elTrack &amp;&amp; window.elTrack(\'zovo_bfcm_click\',{site:\'englishlearner.org\',placement:\'bfcm_bar\'})">Claim $79 deal &rarr;</a></span>'
       + '<button type="button" aria-label="Dismiss Black Friday notice" style="background:transparent;border:0;color:#d1d5db;cursor:pointer;font-size:16px;line-height:1;padding:2px 6px;margin-left:4px;">&times;</button>';
     var closeBtn = bar.querySelector('button');
