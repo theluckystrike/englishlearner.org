@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PTE Academic overall score calculator (4 skills)</title>
+<meta name="description" content="Estimate your PTE Academic overall score from Listening, Reading, Speaking, and Writing (10 to 90), with CEFR level, IELTS band, and visa tier.">
+<link rel="canonical" href="https://englishlearner.org/tools/pte-overall-score-calculator/">
+<meta name="google-adsense-account" content="ca-pub-2241192243363112">
+<meta property="og:title" content="PTE Academic overall score calculator (4 skills)">
+<meta property="og:description" content="Estimate your PTE Academic overall score from Listening, Reading, Speaking, and Writing (10 to 90), with CEFR level, IELTS band, and visa tier.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://englishlearner.org/tools/pte-overall-score-calculator/">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "PTE Academic overall score calculator (4 skills)", "url": "https://englishlearner.org/tools/pte-overall-score-calculator/", "description": "Estimate your PTE Academic overall score from Listening, Reading, Speaking, and Writing (10 to 90), with CEFR level, IELTS band, and visa tier.", "applicationCategory": "EducationalApplication", "operatingSystem": "Web", "inLanguage": "en", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Person", "name": "Michael Lip", "url": "https://englishlearner.org/about/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is the PTE overall score an exact average of the four skills?", "acceptedAnswer": {"@type": "Answer", "text": "No, Pearson scores integrated tasks across multiple skills, though the average of your four communicative skills usually lands within 1 to 2 points of the official overall score."}}, {"@type": "Question", "name": "What PTE score gives Superior English for Australia PR?", "acceptedAnswer": {"@type": "Answer", "text": "You need at least 79 in each of Listening, Reading, Speaking, and Writing."}}, {"@type": "Question", "name": "Which PTE tasks raise Writing and Listening together?", "acceptedAnswer": {"@type": "Answer", "text": "Write From Dictation and Summarize Spoken Text contribute heavily to both Listening and Writing."}}, {"@type": "Question", "name": "How long are PTE Academic scores valid?", "acceptedAnswer": {"@type": "Answer", "text": "PTE Academic scores remain valid for two years for university admissions and up to three years for some Australian visas."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://englishlearner.org/"}, {"@type": "ListItem", "position": 2, "name": "Practice", "item": "https://englishlearner.org/tools/"}, {"@type": "ListItem", "position": 3, "name": "PTE overall score calculator", "item": "https://englishlearner.org/tools/pte-overall-score-calculator/"}]}</script>
+<script src="/assets/site.js?v=14" defer></script>
+<meta property="og:image:alt" content="English Learner free CEFR and exam tools">
+<link rel="stylesheet" href="/assets/tool.css">
+<link rel="stylesheet" href="/assets/site.css?v=13-cro-20261106">
+<link rel="stylesheet" href="/assets/fye-cta.css?v=6">
+<style>.s23-box,.s23-box *{box-sizing:border-box}
+.s23-box{max-width:760px;width:100%;margin:18px 0 22px;padding:18px;border:1px solid var(--color-border,#d6d3d1);border-radius:12px;background:var(--color-surface,#fafaf9)}
+.s23-controls{display:grid;gap:14px;margin:0 0 16px}
+.s23-field{display:grid;gap:6px;min-width:0}
+.s23-label-row{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px}
+.s23-label-row label{font:700 15px/1.3 var(--font-ui,inherit);color:var(--color-text,#1c1917)}
+.s23-pill-val{font:700 14.5px/1.2 var(--font-ui,inherit);padding:4px 10px;border-radius:999px;background:var(--color-accent,#1c1917);color:#fff}
+.s23-range-row{display:flex;align-items:center;gap:10px}
+.s23-range-row input[type="range"]{flex:1;min-width:0;accent-color:var(--color-accent,#1c1917);cursor:pointer;height:28px}
+.s23-textarea{width:100%;max-width:100%;padding:10px 12px;border:1px solid var(--color-control-border,#a8a29e);border-radius:8px;background:var(--color-bg,#fff);color:var(--color-text,#1c1917);font:400 15px/1.5 var(--font-ui,inherit)}
+.s23-q-list{display:grid;gap:12px;margin:0 0 16px}
+.s23-q-card{padding:12px 14px;border:1px solid var(--color-border,#e7e5e4);border-radius:10px;background:var(--color-bg,#fff)}
+.s23-q-stem{margin:0 0 8px;font:700 14.5px/1.45 var(--font-ui,inherit);color:var(--color-text,#1c1917)}
+.s23-opts{display:grid;gap:6px}
+.s23-opt{display:flex;align-items:flex-start;gap:8px;padding:7px 10px;border:1px solid var(--color-border,#e7e5e4);border-radius:8px;cursor:pointer;font-size:14px;line-height:1.4;background:var(--color-surface,#fafaf9)}
+.s23-opt input{margin-top:3px;flex-shrink:0}
+.s23-opt.is-right{border-color:#15803d;background:#f0fdf4}
+.s23-opt.is-wrong{border-color:#b91c1c;background:#fef2f2}
+.s23-q-note{margin:8px 0 0;font-size:13px;color:var(--color-secondary,#57534e);line-height:1.45}
+.s23-output{padding:16px;border:2px solid var(--color-accent,#1c1917);border-radius:10px;background:var(--color-bg,#fff)}
+.s23-cefr-row{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin:0 0 12px}
+.s23-cefr-badge{display:inline-flex;align-items:center;justify-content:center;min-width:58px;padding:8px 14px;border-radius:8px;background:var(--color-accent,#1c1917);color:#fff;font:800 22px/1 var(--font-ui,inherit)}
+.s23-cefr-meta{min-width:0;flex:1}
+.s23-cefr-meta h2{margin:0 0 3px;font-size:18px;line-height:1.25}
+.s23-cefr-meta p{margin:0;font-size:14px;color:var(--color-secondary,#57534e);line-height:1.45}
+.s23-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin:12px 0}
+.s23-stat{padding:10px 12px;border:1px solid var(--color-border,#e7e5e4);border-radius:8px;background:var(--color-surface,#fafaf9);min-width:0}
+.s23-stat-k{display:block;font:600 11.5px/1.2 var(--font-ui,inherit);text-transform:uppercase;letter-spacing:.04em;color:var(--color-secondary,#57534e);margin:0 0 4px}
+.s23-stat-v{display:block;font:700 15.5px/1.25 var(--font-ui,inherit);color:var(--color-text,#1c1917);overflow-wrap:anywhere}
+.s23-milestone{margin:12px 0 0;padding:11px 13px;border-radius:8px;background:var(--color-surface-alt,#f5f5f4);border-left:4px solid var(--color-accent,#1c1917);font-size:14px;line-height:1.5}
+.s23-findings{margin:10px 0 0;padding-left:18px;font-size:14px;line-height:1.5}
+.s23-findings li{margin:4px 0}
+.s23-actions{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}
+.s23-card-bar{margin:12px 0 0;padding:10px 12px;border:1px dashed #15803d;border-radius:10px;background:#f0fdf4}
+.s23-card-row{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px}
+.s23-card-row span{font-size:13.5px;color:#14532d;font-weight:600}
+.s23-card-btn{display:inline-flex;align-items:center;justify-content:center;min-height:40px;padding:6px 14px;border:1px solid #15803d;border-radius:999px;background:#fff;color:#14532d;font:700 13.5px/1.2 var(--font-ui,inherit);cursor:pointer;max-width:100%}
+.s23-card-btn:hover{background:#15803d;color:#fff}
+.s23-card-msg{margin:6px 0 0;font-size:13px;color:#166534;font-weight:600}
+.s23-table-wrap{width:100%;max-width:760px;overflow-x:auto;-webkit-overflow-scrolling:touch;margin:12px 0 0;border:1px solid var(--color-border,#e7e5e4);border-radius:8px;background:var(--color-bg,#fff)}
+.s23-table{width:100%;border-collapse:collapse;font-size:14px;min-width:460px}
+.s23-table th,.s23-table td{padding:8px 10px;border-bottom:1px solid var(--color-border,#e7e5e4);text-align:left;vertical-align:top;line-height:1.4}
+.s23-table th{font-weight:700;background:var(--color-surface,#fafaf9)}
+.s23-more{max-width:760px;margin:24px 0}
+.s23-more ul{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:8px 0 0}
+.s23-more a{display:inline-block;padding:6px 12px;border:1px solid var(--color-border,#d6d3d1);border-radius:999px;font-size:14px;text-decoration:none}
+.s23-more a:hover{border-color:var(--color-accent,#1c1917);text-decoration:underline}
+@media(max-width:480px){.s23-box{padding:12px}.s23-card-btn{width:100%}}</style>
+<link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/img/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png" sizes="180x180">
+<meta property="og:image" content="https://englishlearner.org/assets/og/tools-ielts-toefl-estimator.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script src="/assets/support-v3.js?v=3" defer></script>
+</head>
+<body class="el-page">
+<!-- shared-header-start -->
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="el-top"><div class="el-top-inner"><a class="el-brand" href="/" aria-label="English Learner home"><svg class="brand-icon" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true" focusable="false"><rect class="bi-bg" width="32" height="32" rx="4"/><path class="bi-ink" d="M7 8.5c3.3-.9 6.3-.2 9 2.1 2.7-2.3 5.7-3 9-2.1v15c-3.3-.9-6.3-.2-9 2.1-2.7-2.3-5.7-3-9-2.1z M16 10.6v15 M10 12.5c1.3 0 2.3.4 3.5 1.1 M18.5 13.6c1.2-.7 2.2-1.1 3.5-1.1" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="brand-name">English Learner</span></a><nav class="el-nav" aria-label="Main navigation"><a href="/lessons/">Lessons</a><a href="/tools/" aria-current="true">Practice</a><a id="cta-nav_level_test" href="/tools/level-assessment/" class="nav-wide" onclick="window.elTrack &amp;&amp; window.elTrack('cta_click',{cta_id:'nav_level_test'})">Level test</a><a id="cta-fye_page_nav" href="/fix-your-english/" class="nav-wide" onclick="window.elTrack &amp;&amp; window.elTrack('cta_click',{cta_id:'fye_page_nav',cta:'fye_page',src:'nav'})">Workbook</a><a href="/about/" class="nav-wide">About</a></nav></div></header>
+<!-- shared-header-end -->
+<main class="tool-page public-tool" id="main">
+<nav aria-label="Breadcrumb" class="breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/tools/">Practice</a></li><li aria-current="page">PTE overall score calculator</li></ol></nav>
+<h1>PTE Academic overall score calculator</h1>
+<p class="lead">Enter your four PTE communicative skill scores (10 to 90) to estimate your overall score, weakest skill, and visa English tier.</p>
+<p class="helper"><span class="badge">PTE 4 Skills · 10 to 90 Scale</span> Instant calculation in your browser. No account needed.</p>
+<section class="short-answer" aria-label="Short answer"><p>PTE Academic reports an overall score from 10 to 90 alongside four communicative skills. Most Australian and UK visas check both your overall score and your lowest individual skill.</p><p class="updated">Updated 2026-12-02</p></section>
+<div class="ad-slot" data-ad-pos="top" hidden><span class="ad-label">Advertisements</span></div>
+
+<section class="s23-box" id="s23Tool" aria-label="Interactive CEFR and exam tool">
+<div class="s23-controls">
+  <div class="s23-field">
+    <div class="s23-label-row"><label for="s23PL">Listening (10 to 90)</label><span class="s23-pill-val" id="s23PLPill">68</span></div>
+    <div class="s23-range-row"><input id="s23PL" type="range" min="10" max="90" step="1" value="68"></div>
+  </div>
+  <div class="s23-field">
+    <div class="s23-label-row"><label for="s23PR">Reading (10 to 90)</label><span class="s23-pill-val" id="s23PRPill">64</span></div>
+    <div class="s23-range-row"><input id="s23PR" type="range" min="10" max="90" step="1" value="64"></div>
+  </div>
+  <div class="s23-field">
+    <div class="s23-label-row"><label for="s23PS">Speaking (10 to 90)</label><span class="s23-pill-val" id="s23PSPill">72</span></div>
+    <div class="s23-range-row"><input id="s23PS" type="range" min="10" max="90" step="1" value="72"></div>
+  </div>
+  <div class="s23-field">
+    <div class="s23-label-row"><label for="s23PW">Writing (10 to 90)</label><span class="s23-pill-val" id="s23PWPill">66</span></div>
+    <div class="s23-range-row"><input id="s23PW" type="range" min="10" max="90" step="1" value="66"></div>
+  </div>
+</div>
+<div class="s23-output" role="status" aria-live="polite">
+  <div class="s23-cefr-row">
+    <span class="s23-cefr-badge" id="s23CefrBadge">B2</span>
+    <div class="s23-cefr-meta">
+      <h2 id="s23CefrHeading">CEFR B2</h2>
+      <p id="s23CefrSub">Use the controls above to update your CEFR estimate live.</p>
+    </div>
+  </div>
+  <div class="s23-grid">
+    <div class="s23-stat"><span class="s23-stat-k" id="s23S1K">Metric 1</span><span class="s23-stat-v" id="s23S1V">Ready</span></div>
+    <div class="s23-stat"><span class="s23-stat-k" id="s23S2K">Metric 2</span><span class="s23-stat-v" id="s23S2V">Ready</span></div>
+    <div class="s23-stat"><span class="s23-stat-k" id="s23S3K">Metric 3</span><span class="s23-stat-v" id="s23S3V">Ready</span></div>
+    <div class="s23-stat"><span class="s23-stat-k" id="s23S4K">Metric 4</span><span class="s23-stat-v" id="s23S4V">Ready</span></div>
+  </div>
+  <p class="s23-milestone" id="s23Milestone">Next study step. Adjust the controls above to see your target.</p>
+  <ul class="s23-findings" id="s23Findings" hidden></ul>
+  <div class="s23-card-bar" data-cro="s23-free-study-card">
+    <div class="s23-card-row">
+      <span>Save your free 1-page offline CEFR study card for this result.</span>
+      <button type="button" class="s23-card-btn" id="s23CardBtn">Download free CEFR study card (.txt)</button>
+    </div>
+    <p class="s23-card-msg" id="s23CardMsg" aria-live="polite" hidden></p>
+  </div>
+</div>
+</section>
+
+<aside class="fye fye-top" id="cefr-report" data-cro="sprint-20261202-s23-el-pte-overall-score-calculator" data-el-global-strip="pte-overall-score-calculator" data-el-zh-swap="1" data-s2-offer="el-cefr-pte-overall-score-calculator" data-s2-product="el_cefr_report" data-s2-price="4.99" data-s2-name="EnglishLearner.org CEFR Level Report + 30-Day Study Plan (PDF)" data-el-cefr-box="1" aria-label="CEFR Level Report offer">
+<p class="fye-kicker">Global PDF Study Guide · A1 to C2</p>
+<p>Get the EnglishLearner.org CEFR Level Report + 30-Day Study Plan (PDF) for <span data-cefr-echo>B2</span>. <span data-cefr-echo-sub>You get a clear breakdown of what to fix next, 20 targeted practice drills with explanations, and a 25-minute daily roadmap.</span></p>
+<div class="el-cefr-pills" data-el-cefr-pills role="group" aria-label="Choose your CEFR level"><span class="el-cefr-pills-label">Pick level</span><button type="button" class="el-cefr-pill" data-cefr-pick="A1" aria-pressed="false">A1</button><button type="button" class="el-cefr-pill" data-cefr-pick="A2" aria-pressed="false">A2</button><button type="button" class="el-cefr-pill" data-cefr-pick="B1" aria-pressed="false">B1</button><button type="button" class="el-cefr-pill" data-cefr-pick="B2" aria-pressed="true">B2</button><button type="button" class="el-cefr-pill" data-cefr-pick="C1" aria-pressed="false">C1</button><button type="button" class="el-cefr-pill" data-cefr-pick="C2" aria-pressed="false">C2</button></div>
+<p class="el-trust-line">One-time $4.99 · Instant PDF report · 7-day refund guarantee · Secure Stripe checkout shown as Zovo - Autom8 LLC - online tools.</p>
+<div class="fye-actions">
+<a id="cta-el_cefr_pte-overall-score-calculator" data-el-cefr-btn="1" data-cefr-locked="1" href="#cefr-report" data-checkout="https://buy.stripe.com/5kQ4gA6Eq3Fu0tv6IJ43S3U?client_reference_id=s23_englishlearner_pte-overall-score-calculator" rel="nofollow" class="btn btn-primary">Get my B2 30-day CEFR PDF plan ($4.99)</a>
+<a class="fye-more" href="/tools/pte-score-to-ielts-converter/">Open the PTE to IELTS converter</a>
+</div>
+<details class="el-sample-preview"><summary>Preview the 4-section sample PDF table of contents ($4.99)</summary><ol class="el-toc-list"><li>Section 1, Score and Band Diagnostic (pp. 1 to 3). Explains what your exact <span data-cefr-echo>B2</span> band means across grammar, vocabulary, reading, and writing, plus the main error pattern holding back your next band.</li><li>Section 2, Targeted Practice Drills and Answer Key (pp. 4 to 8). Includes 20 calibrated questions built to move your current score to the next CEFR band, with plain-English explanations.</li><li>Section 3, 30-Day Daily Study Plan (pp. 9 to 12). Gives you a 25-minute daily schedule across Weeks 1 to 4 paired with free interactive drills on englishlearner.org.</li><li>Section 4, Day-30 Readiness and Retest Checklist (pp. 13 to 14). Provides a timed self-check rubric, exam pacing guide, and score-gain check before booking an official test.</li></ol></details>
+</aside>
+
+<div class="ad-slot" data-ad-pos="mid" hidden><span class="ad-label">Advertisements</span></div>
+
+<section class="reading" aria-labelledby="table-h">
+<h2 id="table-h">PTE Academic skill minimums for study and visas</h2>
+<div class="s23-table-wrap"><table class="s23-table"><thead><tr><th scope="col">Target Tier</th><th scope="col">Min Each Skill</th><th scope="col">IELTS Equiv.</th><th scope="col">Common Use</th></tr></thead><tbody><tr><td>Competent English</td><td>50+</td><td>6.0 each</td><td>Australia Skilled Migration base</td></tr><tr><td>Standard University</td><td>58+</td><td>6.5 overall</td><td>UK and Australian bachelor/master</td></tr><tr><td>Proficient English</td><td>65+</td><td>7.0 each</td><td>Australia +10 PR points</td></tr><tr><td>Superior English</td><td>79+</td><td>8.0 each</td><td>Australia +20 PR points</td></tr></tbody></table></div>
+</section>
+
+<section class="reading" aria-labelledby="faq-h">
+<h2 id="faq-h">Common questions</h2>
+<div class="faq-list"><details class="faq-item"><summary>Is the PTE overall score an exact average of the four skills?</summary><p>No, Pearson scores integrated tasks across multiple skills, though the average of your four communicative skills usually lands within 1 to 2 points of the official overall score.</p></details><details class="faq-item"><summary>What PTE score gives Superior English for Australia PR?</summary><p>You need at least 79 in each of Listening, Reading, Speaking, and Writing.</p></details><details class="faq-item"><summary>Which PTE tasks raise Writing and Listening together?</summary><p>Write From Dictation and Summarize Spoken Text contribute heavily to both Listening and Writing.</p></details><details class="faq-item"><summary>How long are PTE Academic scores valid?</summary><p>PTE Academic scores remain valid for two years for university admissions and up to three years for some Australian visas.</p></details></div>
+</section>
+
+<nav class="s23-more reading" aria-label="More CEFR and exam interactive tools">
+<h2>More CEFR and exam interactive tools</h2>
+<ul><li><a href="/tools/ielts-overall-band-calculator/">IELTS overall band calculator</a></li><li><a href="/tools/ielts-task-1-word-count-checker/">IELTS Task 1 word counter</a></li><li><a href="/tools/toefl-overall-score-calculator/">TOEFL total score calculator</a></li><li><a href="/tools/toefl-academic-discussion-estimator/">TOEFL Academic Discussion estimator</a></li><li><a href="/tools/pte-score-to-toefl-converter/">PTE to TOEFL converter</a></li><li><a href="/tools/cambridge-a2-key-score/">Cambridge A2 Key score</a></li><li><a href="/tools/cambridge-scale-to-pte-converter/">Cambridge Scale to PTE converter</a></li><li><a href="/tools/ielts-to-clb-canada-calculator/">IELTS General to Canada CLB</a></li><li><a href="/tools/celpip-to-clb-and-cefr-converter/">CELPIP to CLB and CEFR</a></li></ul>
+</nav>
+
+<section class="next-step">
+<h2>Next step</h2>
+<div class="next-step-actions">
+<a class="btn btn-primary" href="/tools/pte-score-to-ielts-converter/">Open the PTE to IELTS converter</a>
+<a class="btn" href="/tools/level-assessment/">Full 30-question level test</a>
+<a class="btn" href="/tools/">All free practice tools</a>
+</div>
+</section>
+<noscript><p>Interactive calculations require JavaScript. You can still read the full reference table and FAQ above.</p></noscript>
+</main>
+<script>
+(function () {
+  var CFG = {"slug": "pte-overall-score-calculator", "h1": "PTE Academic overall score calculator", "defaultCefr": "B2"};
+
+  var root = document.getElementById('s23Tool');
+  if (!root) return;
+
+  var CEFR_ORDER = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
+  var CEFR_CARDS = {
+    A1: { title: 'A1 Beginner (IELTS 2.5 to 3.5 | ~500 words)', focus: ['Present and past simple of core verbs', 'Articles a, an, and the by sound', 'Prepositions of time and place (in, on, at)', 'Everyday S-V-O sentence order', 'High-frequency daily phrases'] },
+    A2: { title: 'A2 Elementary (IELTS 4.0 | ~1,000 words)', focus: ['Past simple vs past continuous', 'Future plans with going to vs will', 'Comparatives and superlatives', 'Present perfect for life experience', 'Common phrasal verbs for daily routines'] },
+    B1: { title: 'B1 Intermediate (IELTS 4.5 to 5.5 | ~2,000 words)', focus: ['Present perfect vs past simple with since and for', 'First and second conditionals', 'Active vs passive voice in reports', 'Relative clauses with who, which, and that', 'Clear 3-paragraph email and essay structure'] },
+    B2: { title: 'B2 Upper-Intermediate (IELTS 6.0 to 6.5 | ~4,000 words)', focus: ['Past perfect and narrative sequence', 'Third and mixed conditionals', 'Eliminating recurring article and preposition slips', 'Workplace hedging and polite disagreement', 'Timed 4-paragraph arguments with clear cohesion'] },
+    C1: { title: 'C1 Advanced (IELTS 7.0 to 8.0 | ~8,000 words)', focus: ['Negative inversion (Not only did..., Rarely have...)', 'Participle clauses and concise nominalization', 'Academic hedging and Coxhead AWL collocations', 'Spontaneous 3-minute structured speaking', 'Consistent register across formal reports'] },
+    C2: { title: 'C2 Proficiency (IELTS 8.5 to 9.0 | 14,000+ words)', focus: ['Fronted negative adverbs and cleft emphasis', 'Fine modal contrast and understatement', 'Effortless idioms with exact register control', 'Synthesizing layered arguments cleanly', 'Publication-grade self-editing under time pressure'] }
+  };
+
+  var state = {
+    cefr: CFG.defaultCefr || 'B2',
+    scoreTag: '',
+    headline: '',
+    milestone: '',
+    summaryLine: ''
+  };
+
+  var badgeEl = document.getElementById('s23CefrBadge');
+  var headingEl = document.getElementById('s23CefrHeading');
+  var subEl = document.getElementById('s23CefrSub');
+  var s1k = document.getElementById('s23S1K'), s1v = document.getElementById('s23S1V');
+  var s2k = document.getElementById('s23S2K'), s2v = document.getElementById('s23S2V');
+  var s3k = document.getElementById('s23S3K'), s3v = document.getElementById('s23S3V');
+  var s4k = document.getElementById('s23S4K'), s4v = document.getElementById('s23S4V');
+  var msEl = document.getElementById('s23Milestone');
+  var findingsEl = document.getElementById('s23Findings');
+  var offerBox = document.getElementById('cefr-report');
+  var ctaBtn = document.getElementById('cta-el_cefr_' + CFG.slug);
+  var dlBtn = document.getElementById('s23CardBtn');
+  var dlMsg = document.getElementById('s23CardMsg');
+
+  function syncOffer(lv, scoreTag, milestone) {
+    if (CEFR_ORDER.indexOf(lv) < 0) lv = 'B2';
+    state.cefr = lv;
+    state.scoreTag = scoreTag || '';
+    state.milestone = milestone || '';
+    try { localStorage.setItem('el_cefr_pick', lv); } catch (e) {}
+    if (!offerBox) return;
+    var pills = offerBox.querySelectorAll('[data-cefr-pick]');
+    for (var i = 0; i < pills.length; i++) {
+      pills[i].setAttribute('aria-pressed', pills[i].getAttribute('data-cefr-pick') === lv ? 'true' : 'false');
+    }
+    var echoLabel = scoreTag ? (lv + ' (' + scoreTag + ')') : lv;
+    var echoSpans = offerBox.querySelectorAll('[data-cefr-echo]');
+    for (var k = 0; k < echoSpans.length; k++) {
+      echoSpans[k].textContent = echoLabel;
+    }
+    var subSpan = offerBox.querySelector('[data-cefr-echo-sub]');
+    if (subSpan && milestone) subSpan.textContent = milestone;
+    if (ctaBtn) {
+      ctaBtn.setAttribute('data-cefr-locked', '1');
+      ctaBtn.textContent = 'Get my ' + echoLabel + ' 30-day CEFR PDF plan ($4.99)';
+    }
+  }
+
+  function render(res) {
+    var lv = res.cefr || 'B2';
+    state.headline = res.headline || ('CEFR ' + lv);
+    state.summaryLine = res.sub || '';
+    if (badgeEl) badgeEl.textContent = lv;
+    if (headingEl) headingEl.textContent = 'CEFR ' + lv + ' (' + (res.headline || lv) + ')';
+    if (subEl) subEl.textContent = res.sub || '';
+    if (s1k && res.s1k) s1k.textContent = res.s1k;
+    if (s1v) s1v.textContent = res.s1v || 'N/A';
+    if (s2k && res.s2k) s2k.textContent = res.s2k;
+    if (s2v) s2v.textContent = res.s2v || 'N/A';
+    if (s3k && res.s3k) s3k.textContent = res.s3k;
+    if (s3v) s3v.textContent = res.s3v || 'N/A';
+    if (s4k && res.s4k) s4k.textContent = res.s4k;
+    if (s4v) s4v.textContent = res.s4v || 'N/A';
+    if (msEl) msEl.textContent = 'Next study step. ' + (res.milestone || '');
+    if (findingsEl) {
+      findingsEl.innerHTML = '';
+      if (res.findings && res.findings.length) {
+        findingsEl.hidden = false;
+        for (var i = 0; i < res.findings.length; i++) {
+          var li = document.createElement('li');
+          li.textContent = res.findings[i];
+          findingsEl.appendChild(li);
+        }
+      } else {
+        findingsEl.hidden = true;
+      }
+    }
+    syncOffer(lv, res.scoreTag || '', res.milestone || '');
+  }
+
+  if (offerBox) {
+    offerBox.addEventListener('click', function (ev) {
+      var pill = ev.target && ev.target.closest ? ev.target.closest('[data-cefr-pick]') : null;
+      if (!pill) return;
+      var picked = pill.getAttribute('data-cefr-pick');
+      if (CEFR_ORDER.indexOf(picked) >= 0) {
+        syncOffer(picked, '', 'A tailored 25-minute daily roadmap and 20 targeted drills for ' + picked + '.');
+      }
+    });
+  }
+
+  if (ctaBtn) {
+    ctaBtn.addEventListener('click', function (e) {
+      if (e.isTrusted !== true) return;
+      e.preventDefault();
+      var url = ctaBtn.getAttribute('data-checkout') || '';
+      if (url.indexOf('https://buy.stripe.com/') !== 0) return;
+      var cref = 's23_englishlearner_' + CFG.slug;
+      var payload = {
+        product: 'el_cefr_report',
+        price: 4.99,
+        currency: 'USD',
+        value: 4.99,
+        src: cref,
+        cta_id: 'el_cefr_' + CFG.slug,
+        placement: 's23_tool_' + CFG.slug
+      };
+      if (typeof window.gtag === 'function') {
+        window.gtag('event', 'begin_checkout', payload);
+      } else if (window.elTrack) {
+        window.elTrack('begin_checkout', payload);
+      }
+      window.location.href = url;
+    });
+  }
+
+  if (dlBtn) {
+    dlBtn.addEventListener('click', function () {
+      var lv = state.cefr || 'B2';
+      var card = CEFR_CARDS[lv] || CEFR_CARDS.B2;
+      var lines = [
+        '============================================================',
+        'ENGLISHLEARNER.ORG - FREE 1-PAGE CEFR STUDY CARD (' + lv + ')',
+        '============================================================',
+        'Tool: ' + CFG.h1,
+        'Result: CEFR ' + lv + (state.scoreTag ? (' (' + state.scoreTag + ')') : ''),
+        'Level Summary: ' + card.title,
+        'Source: https://englishlearner.org/tools/' + CFG.slug + '/',
+        '',
+        '1. YOUR NEXT TARGET',
+        '  ' + (state.milestone || 'Focus on daily timed output and eliminating recurring grammar slips.'),
+        '',
+        '2. TOP 5 PRIORITIES FOR ' + lv
+      ];
+      for (var i = 0; i < card.focus.length; i++) {
+        lines.push('  ' + (i + 1) + '. ' + card.focus[i]);
+      }
+      lines.push(
+        '',
+        '3. 25-MINUTE DAILY STUDY ROUTINE (5 DAYS/WEEK)',
+        '  Mon: Review 1 core grammar rule and write 5 original sentences (25m)',
+        '  Tue: Timed reading or listening drill at ' + lv + ' level (25m)',
+        '  Wed: Learn 8 collocations or phrasal verbs in context (25m)',
+        '  Thu: Record a 2-minute spoken answer and self-check slips (25m)',
+        '  Fri: Mini retest and log your top 3 recurring mistakes (25m)',
+        '',
+        '4. FREE NEXT LINKS ON ENGLISHLEARNER.ORG',
+        '  - Full Level Test: https://englishlearner.org/tools/level-assessment/',
+        '  - All Practice Tools: https://englishlearner.org/tools/',
+        '  - Full 30-Day PDF Plan ($4.99): https://englishlearner.org/tools/' + CFG.slug + '/#cefr-report',
+        '============================================================'
+      );
+      var blob = new Blob([lines.join('\n')], { type: 'text/plain;charset=utf-8' });
+      var url = URL.createObjectURL(blob);
+      var a = document.createElement('a');
+      a.href = url;
+      a.download = 'englishlearner-' + CFG.slug + '-' + lv.toLowerCase() + '-card.txt';
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      setTimeout(function () { URL.revokeObjectURL(url); }, 1000);
+      if (dlMsg) {
+        dlMsg.textContent = 'Downloaded your free ' + lv + ' study card (.txt). Scroll below for the full 30-day PDF plan.';
+        dlMsg.hidden = false;
+      }
+      if (window.elTrack) window.elTrack('free_study_card_download', { level: lv, page: CFG.slug });
+    });
+  }
+
+  function initQuiz(questions, scoreFn) {
+    var listEl = document.getElementById('s23QuizList');
+    var submitBtn = document.getElementById('s23SubmitBtn');
+    var resetBtn = document.getElementById('s23ResetBtn');
+    if (!listEl) return;
+
+    function build() {
+      listEl.innerHTML = '';
+      for (var i = 0; i < questions.length; i++) {
+        var q = questions[i];
+        var card = document.createElement('div');
+        card.className = 's23-q-card';
+        var stem = document.createElement('p');
+        stem.className = 's23-q-stem';
+        stem.textContent = (i + 1) + '. ' + q.q;
+        card.appendChild(stem);
+        var opts = document.createElement('div');
+        opts.className = 's23-opts';
+        for (var j = 0; j < q.opts.length; j++) {
+          var lbl = document.createElement('label');
+          lbl.className = 's23-opt';
+          var inp = document.createElement('input');
+          inp.type = 'radio';
+          inp.name = 's23q' + i;
+          inp.value = String(j);
+          lbl.appendChild(inp);
+          var sp = document.createElement('span');
+          sp.textContent = q.opts[j];
+          lbl.appendChild(sp);
+          opts.appendChild(lbl);
+        }
+        card.appendChild(opts);
+        var note = document.createElement('p');
+        note.className = 's23-q-note';
+        note.id = 's23Note' + i;
+        note.hidden = true;
+        card.appendChild(note);
+        listEl.appendChild(card);
+      }
+    }
+
+    function grade() {
+      var right = 0;
+      var answered = 0;
+      var misses = [];
+      for (var i = 0; i < questions.length; i++) {
+        var q = questions[i];
+        var radios = listEl.querySelectorAll('input[name="s23q' + i + '"]');
+        var chosen = -1;
+        for (var j = 0; j < radios.length; j++) {
+          var lbl = radios[j].parentNode;
+          lbl.classList.remove('is-right', 'is-wrong');
+          if (radios[j].checked) chosen = j;
+        }
+        var note = document.getElementById('s23Note' + i);
+        if (chosen >= 0) {
+          answered++;
+          if (chosen === q.ans) {
+            right++;
+            radios[chosen].parentNode.classList.add('is-right');
+          } else {
+            radios[chosen].parentNode.classList.add('is-wrong');
+            radios[q.ans].parentNode.classList.add('is-right');
+            misses.push(q.tag);
+          }
+          if (note) { note.textContent = q.exp; note.hidden = false; }
+        }
+      }
+      scoreFn(right, answered, misses);
+    }
+
+    build();
+    if (submitBtn) submitBtn.addEventListener('click', grade);
+    if (resetBtn) resetBtn.addEventListener('click', function () { build(); scoreFn(0, 0, []); });
+    scoreFn(0, 0, []);
+  }
+
+  var pl = document.getElementById('s23PL'), pr = document.getElementById('s23PR'), ps = document.getElementById('s23PS'), pw = document.getElementById('s23PW');
+  function calc() {
+    var l = parseInt(pl.value, 10), r = parseInt(pr.value, 10), s = parseInt(ps.value, 10), w = parseInt(pw.value, 10);
+    document.getElementById('s23PLPill').textContent = String(l);
+    document.getElementById('s23PRPill').textContent = String(r);
+    document.getElementById('s23PSPill').textContent = String(s);
+    document.getElementById('s23PWPill').textContent = String(w);
+    var overall = Math.round((l + r + s + w) / 4);
+    var minSkill = Math.min(l, r, s, w);
+    var arr = [{ n: 'Listening', v: l }, { n: 'Reading', v: r }, { n: 'Speaking', v: s }, { n: 'Writing', v: w }];
+    arr.sort(function (a, b) { return a.v - b.v; });
+    var low = arr[0];
+    var lv = overall < 30 ? 'A1' : (overall < 43 ? 'A2' : (overall < 59 ? 'B1' : (overall < 76 ? 'B2' : (overall < 85 ? 'C1' : 'C2'))));
+    var ielts = overall < 43 ? '5.0' : (overall < 51 ? '5.5' : (overall < 58 ? '6.0' : (overall < 65 ? '6.5' : (overall < 73 ? '7.0' : (overall < 79 ? '7.5' : (overall < 84 ? '8.0' : '8.5+'))))));
+    var visa = minSkill >= 79 ? 'Superior (79+ each)' : (minSkill >= 65 ? 'Proficient (65+ each)' : (minSkill >= 50 ? 'Competent (50+ each)' : 'Below 50 floor'));
+    var ms = minSkill < 65
+      ? ('Raise ' + low.n + ' by ' + (65 - low.v) + ' points to hit Proficient English (65+ each) across all four skills.')
+      : (minSkill < 79
+        ? ('You meet Proficient English. Lift ' + low.n + ' by ' + (79 - low.v) + ' points to reach Superior English (79+ each).')
+        : 'Every skill sits at 79 or higher, meeting Superior English requirements.');
+    render({
+      cefr: lv,
+      scoreTag: 'PTE ' + overall + '/90',
+      headline: 'Estimated PTE Overall ' + overall + ' / 90 (IELTS ' + ielts + ')',
+      sub: 'Average across four communicative skills is ' + overall + ', with ' + low.n + ' (' + low.v + ') as your current floor.',
+      s1k: 'Est. Overall', s1v: overall + ' / 90',
+      s2k: 'Lowest Skill', s2v: low.n + ' (' + low.v + ')',
+      s3k: 'IELTS Band', s3v: 'Band ' + ielts,
+      s4k: 'Visa Tier', s4v: visa,
+      milestone: ms
+    });
+  }
+  [pl, pr, ps, pw].forEach(function (el) { el.addEventListener('input', calc); });
+  calc();
+
+})();
+</script>
+<!-- shared-footer-start -->
+<footer class="el-foot"><div class="footer-inner"><a class="el-brand" href="/" aria-label="English Learner home"><svg class="brand-icon" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true" focusable="false"><rect class="bi-bg" width="32" height="32" rx="4"/><path class="bi-ink" d="M7 8.5c3.3-.9 6.3-.2 9 2.1 2.7-2.3 5.7-3 9-2.1v15c-3.3-.9-6.3-.2-9 2.1-2.7-2.3-5.7-3-9-2.1z M16 10.6v15 M10 12.5c1.3 0 2.3.4 3.5 1.1 M18.5 13.6c1.2-.7 2.2-1.1 3.5-1.1" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="brand-name">English Learner</span></a><section class="support-foot" data-support-cta="footer" aria-labelledby="support-foot-h"><h2 id="support-foot-h" class="sct-maker"><img class="sct-face" src="/assets/michael-128.webp" width="40" height="40" loading="lazy" alt="Michael Lip">Made by Michael, one person and a lot of coffee.</h2><p>If English Learner has helped you, you can buy me a coffee. It honestly makes my day, and I read every note that comes with one.</p><div class="support-actions"><a id="cta-support_paypal" class="btn" data-rail="paypal" href="https://paypal.me/najzzz/5USD" rel="noopener" target="_blank">Buy me a coffee · $5 <small>via PayPal</small></a><a id="cta-support_bmc" class="btn" data-rail="bmc" href="https://buymeacoffee.com/michaellip" rel="noopener" target="_blank">Card, any amount or monthly</a><a id="cta-support_github" class="btn sct-github" href="https://github.com/sponsors/theluckystrike" data-rail="github" target="_blank" rel="noopener">Sponsor on GitHub<small>monthly or one-time</small></a><a class="support-why" href="/support/">Why I ask</a></div></section><div class="footer-groups"><section><h2>Study</h2><ul><li><a href="/lessons/">Lessons</a></li><li><a href="/lessons/cefr-levels/">English levels</a></li><li><a id="cta-fye_page_footer" href="/fix-your-english/" onclick="window.elTrack &amp;&amp; window.elTrack('cta_click',{cta_id:'fye_page_footer',cta:'fye_page',src:'footer'})">Workbook for Chinese speakers</a></li><li><a href="https://zovo.one/guides/best-chrome-extensions-for-students-2026" rel="noopener">Chrome Study Extensions by Zovo</a></li></ul></section><section><h2>Practice</h2><ul><li><a href="/tools/level-assessment/">Level test</a></li><li><a href="/tools/grammar-exercises/">Grammar exercises</a></li><li><a href="/tools/irregular-verbs/">Irregular verbs</a></li><li><a href="/tools/vocabulary-quiz/">Vocabulary quiz</a></li><li><a href="/tools/idioms-dictionary/">Idioms dictionary</a></li><li><a href="/tools/preposition-practice-tool/">Preposition practice</a></li></ul></section><section><h2>Site</h2><ul><li><a href="/about/">About</a></li><li><a href="/services/">Custom tools for teachers</a></li><li><a href="/contact/">Contact</a></li><li><a href="/support/">Support the site</a></li></ul></section><section><h2>Privacy</h2><ul><li><a href="/privacy/">Privacy policy</a></li><li><a href="/terms/">Terms of use</a></li><li><button type="button" class="el-link" data-el-privacy-choices>Privacy choices</button></li></ul></section></div><p>English Learner is an independent site run by Michael Lip.</p><p>&copy; 2026 englishlearner.org. Not connected to any exam board.</p><p class="promotion">From the same developer, <a href="https://www.belikenative.com?ref=satellite" rel="noopener">BeLikeNative</a>, a writing assistant. The link promotes our own product.</p></div></footer>
+<!-- shared-footer-end -->
+<script src="/assets/js/eng-ui.js" defer></script>
+<script src="/assets/s2-offer.js?v=2" defer></script>
+</body>
+</html>
