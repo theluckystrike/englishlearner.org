@@ -5,9 +5,9 @@
   var LISTING_ENDPOINT = 'https://fleet-lead-capture.lipmichal.workers.dev/api/submit-listing';
   var SUPPORT_EMAIL = 'support@zovo.one';
 
-  var STRIPE_LISTING_URL = '';
-  var STRIPE_FEATURED_URL = '';
-  var STRIPE_SPOTLIGHT_URL = '';
+  var STRIPE_LISTING_URL = 'https://buy.stripe.com/14AbJ20g2a3S2BD8QR43T2c';
+  var STRIPE_FEATURED_URL = 'https://buy.stripe.com/aFaeVe0g2focccdgjj43T2d';
+  var STRIPE_SPOTLIGHT_URL = 'https://buy.stripe.com/28E5kE8My3Fugst6IJ43T2e';
 
   function mailtoUrl(subject, body) {
     return 'mailto:' + SUPPORT_EMAIL +
